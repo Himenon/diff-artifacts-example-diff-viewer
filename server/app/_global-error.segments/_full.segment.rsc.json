@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/_global-error.segments/_full.segment.rsc",
-    "outputFile": ".next-base/server/app/_global-error.segments/_full.segment.rsc.json",
+    "inputFile": ".next-pr/server/app/_global-error.segments/_full.segment.rsc",
+    "outputFile": ".next-pr/server/app/_global-error.segments/_full.segment.rsc.json",
     "chunkCount": 13
   },
   "chunks": [
@@ -90,7 +90,7 @@
       "timestamp": 0,
       "value": {
         "P": null,
-        "b": "z2IF49LBvVddM0KxkTZSk",
+        "b": "w2bhqGQbBNy1IAJUqOEfc",
         "c": ["", "_global-error"],
         "q": "",
         "i": false,
