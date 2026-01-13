@@ -401,6 +401,9 @@
 }
 @layer components;
 @layer utilities {
+  .absolute {
+    position: absolute;
+  }
   .contents {
     display: contents;
   }

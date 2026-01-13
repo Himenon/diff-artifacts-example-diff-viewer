@@ -266,8 +266,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
     "[project]/app/favicon.ico": [],
     "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error":
       [],
-    "[project]/app/layout": [{ path: "static/chunks/bab02cebe152dcbd.css", inlined: false }],
-    "[project]/app/page": [{ path: "static/chunks/bab02cebe152dcbd.css", inlined: false }],
+    "[project]/app/layout": [{ path: "static/chunks/3f4ff7721a87b6c0.css", inlined: false }],
+    "[project]/app/page": [{ path: "static/chunks/3f4ff7721a87b6c0.css", inlined: false }],
   },
   entryJSFiles: {
     "[project]/app/favicon.ico": [

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/_not-found.segments/_tree.segment.rsc",
-    "outputFile": ".next-base/server/app/_not-found.segments/_tree.segment.rsc.json",
+    "inputFile": ".next-pr/server/app/_not-found.segments/_tree.segment.rsc",
+    "outputFile": ".next-pr/server/app/_not-found.segments/_tree.segment.rsc.json",
     "chunkCount": 2
   },
   "chunks": [
@@ -11,7 +11,7 @@
       "id": "0",
       "timestamp": 0,
       "code": "L",
-      "value": ["/_next/static/chunks/bab02cebe152dcbd.css", "style"]
+      "value": ["/_next/static/chunks/3f4ff7721a87b6c0.css", "style"]
     },
     {
       "index": 2,
@@ -19,7 +19,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "k5l9A66kmuijImM1JBjHO",
+        "buildId": "Qp5wJqCDKc6-kEG_QpARa",
         "tree": {
           "name": "",
           "paramType": null,

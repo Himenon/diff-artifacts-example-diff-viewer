@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/_not-found.segments/_full.segment.rsc",
-    "outputFile": ".next-base/server/app/_not-found.segments/_full.segment.rsc.json",
+    "inputFile": ".next-pr/server/app/_not-found.segments/_full.segment.rsc",
+    "outputFile": ".next-pr/server/app/_not-found.segments/_full.segment.rsc.json",
     "chunkCount": 14
   },
   "chunks": [
@@ -89,7 +89,7 @@
       "id": "0",
       "timestamp": 0,
       "code": "L",
-      "value": ["/_next/static/chunks/bab02cebe152dcbd.css", "style"]
+      "value": ["/_next/static/chunks/3f4ff7721a87b6c0.css", "style"]
     },
     {
       "index": 10,
@@ -98,7 +98,7 @@
       "timestamp": 0,
       "value": {
         "P": null,
-        "b": "k5l9A66kmuijImM1JBjHO",
+        "b": "Qp5wJqCDKc6-kEG_QpARa",
         "c": ["", "_not-found"],
         "q": "",
         "i": false,
@@ -135,7 +135,7 @@
                         "key": "0",
                         "props": {
                           "rel": "stylesheet",
-                          "href": "/_next/static/chunks/bab02cebe152dcbd.css",
+                          "href": "/_next/static/chunks/3f4ff7721a87b6c0.css",
                           "precedence": "next"
                         }
                       }
