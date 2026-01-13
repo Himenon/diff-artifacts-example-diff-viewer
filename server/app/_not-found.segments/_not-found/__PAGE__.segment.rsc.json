@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc",
-    "outputFile": ".next-base/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc.json",
+    "inputFile": ".next-pr/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc",
+    "outputFile": ".next-pr/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc.json",
     "chunkCount": 5
   },
   "chunks": [
@@ -34,7 +34,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "z2IF49LBvVddM0KxkTZSk",
+        "buildId": "KZilrM5Y2HG0HJzeylRGD",
         "rsc": {
           "type": {
             "$$type": "reference",
