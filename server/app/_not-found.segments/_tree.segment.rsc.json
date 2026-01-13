@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/_not-found.segments/_tree.segment.rsc",
-    "outputFile": ".next-base/server/app/_not-found.segments/_tree.segment.rsc.json",
+    "inputFile": ".next-pr/server/app/_not-found.segments/_tree.segment.rsc",
+    "outputFile": ".next-pr/server/app/_not-found.segments/_tree.segment.rsc.json",
     "chunkCount": 2
   },
   "chunks": [
@@ -19,7 +19,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "z2IF49LBvVddM0KxkTZSk",
+        "buildId": "KvVDlzOl5IKRBPSxYxY2g",
         "tree": {
           "name": "",
           "paramType": null,
