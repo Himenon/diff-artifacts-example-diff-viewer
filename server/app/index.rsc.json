@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/index.rsc",
-    "outputFile": ".next-base/server/app/index.rsc.json",
+    "inputFile": ".next-pr/server/app/index.rsc",
+    "outputFile": ".next-pr/server/app/index.rsc.json",
     "chunkCount": 20
   },
   "chunks": [

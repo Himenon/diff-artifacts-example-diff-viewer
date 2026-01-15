@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-base/server/app/_not-found.segments/_not-found.segment.rsc",
-    "outputFile": ".next-base/server/app/_not-found.segments/_not-found.segment.rsc.json",
+    "inputFile": ".next-pr/server/app/_not-found.segments/_not-found.segment.rsc",
+    "outputFile": ".next-pr/server/app/_not-found.segments/_not-found.segment.rsc.json",
     "chunkCount": 4
   },
   "chunks": [
