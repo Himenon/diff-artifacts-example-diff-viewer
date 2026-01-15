@@ -1,2 +1,2 @@
 self.__RSC_SERVER_MANIFEST =
-  '{\n  "node": {},\n  "edge": {},\n  "encryptionKey": "62vBOH+2sWzzsBWJeVl1rOJu4ayGN9E30rjZGaCVhO0="\n}';
+  '{\n  "node": {},\n  "edge": {},\n  "encryptionKey": "yGDzVpY1zYhjT8CxzesN0/usLP11nHUZ0qY65XFux3s="\n}';
