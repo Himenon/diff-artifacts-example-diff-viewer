@@ -39,7 +39,7 @@
       "id": "0",
       "timestamp": 0,
       "code": "L",
-      "value": ["/_next/static/chunks/3f4ff7721a87b6c0.css", "style"]
+      "value": ["/_next/static/chunks/ad266ac1e50e4a68.css", "style"]
     },
     {
       "index": 5,
@@ -47,7 +47,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "SxljMNf59EneYzRP1Qu4M",
+        "buildId": "${buildId}",
         "rsc": {
           "type": {
             "$$type": "reference",
@@ -64,7 +64,7 @@
                   "key": "0",
                   "props": {
                     "rel": "stylesheet",
-                    "href": "/_next/static/chunks/3f4ff7721a87b6c0.css",
+                    "href": "/_next/static/chunks/ad266ac1e50e4a68.css",
                     "precedence": "next"
                   }
                 }

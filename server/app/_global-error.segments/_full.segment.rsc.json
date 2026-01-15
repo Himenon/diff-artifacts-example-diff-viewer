@@ -90,7 +90,12 @@
       "timestamp": 0,
       "value": {
         "P": null,
-        "b": "SxljMNf59EneYzRP1Qu4M",
+        "b": {
+          "$$type": "reference",
+          "id": "NaN",
+          "identifier": "",
+          "type": "Reference"
+        },
         "c": ["", "_global-error"],
         "q": "",
         "i": false,

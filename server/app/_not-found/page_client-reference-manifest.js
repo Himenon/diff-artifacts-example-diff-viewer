@@ -267,7 +267,7 @@ globalThis.__RSC_MANIFEST["/_not-found/page"] = {
   edgeRscModuleMapping: {},
   entryCSSFiles: {
     "[project]/app/favicon.ico": [],
-    "[project]/app/layout": [{ path: "static/chunks/3f4ff7721a87b6c0.css", inlined: false }],
+    "[project]/app/layout": [{ path: "static/chunks/ad266ac1e50e4a68.css", inlined: false }],
   },
   entryJSFiles: {
     "[project]/app/favicon.ico": [

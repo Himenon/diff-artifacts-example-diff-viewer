@@ -11,7 +11,7 @@
       "id": "0",
       "timestamp": 0,
       "code": "L",
-      "value": ["/_next/static/chunks/3f4ff7721a87b6c0.css", "style"]
+      "value": ["/_next/static/chunks/ad266ac1e50e4a68.css", "style"]
     },
     {
       "index": 2,
@@ -19,7 +19,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "SxljMNf59EneYzRP1Qu4M",
+        "buildId": "${buildId}",
         "tree": {
           "name": "",
           "paramType": null,

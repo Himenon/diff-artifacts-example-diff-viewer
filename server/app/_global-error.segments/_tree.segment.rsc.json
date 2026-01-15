@@ -11,7 +11,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "SxljMNf59EneYzRP1Qu4M",
+        "buildId": "${buildId}",
         "tree": {
           "name": "",
           "paramType": null,
