@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/index.segments/_head.segment.rsc",
-    "outputFile": ".next-pr/server/app/index.segments/_head.segment.rsc.json",
+    "inputFile": "${workDir}/server/app/index.segments/_head.segment.rsc",
+    "outputFile": "${workDir}/server/app/index.segments/_head.segment.rsc.json",
     "chunkCount": 6
   },
   "chunks": [
@@ -56,7 +56,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "KZilrM5Y2HG0HJzeylRGD",
+        "buildId": "${BUILD_ID}",
         "rsc": {
           "type": {
             "$$type": "reference",

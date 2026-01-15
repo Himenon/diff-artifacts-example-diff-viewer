@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/_global-error.segments/_tree.segment.rsc",
-    "outputFile": ".next-pr/server/app/_global-error.segments/_tree.segment.rsc.json",
+    "inputFile": "${workDir}/server/app/_global-error.segments/_tree.segment.rsc",
+    "outputFile": "${workDir}/server/app/_global-error.segments/_tree.segment.rsc.json",
     "chunkCount": 1
   },
   "chunks": [
@@ -11,7 +11,7 @@
       "id": "0",
       "timestamp": 0,
       "value": {
-        "buildId": "KZilrM5Y2HG0HJzeylRGD",
+        "buildId": "${BUILD_ID}",
         "tree": {
           "name": "",
           "paramType": null,
