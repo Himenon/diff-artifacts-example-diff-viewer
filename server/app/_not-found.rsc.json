@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/_not-found.rsc",
-    "outputFile": ".next-pr/server/app/_not-found.rsc.json",
+    "inputFile": "${workDir}/server/app/_not-found.rsc",
+    "outputFile": "${workDir}/server/app/_not-found.rsc.json",
     "chunkCount": 14
   },
   "chunks": [

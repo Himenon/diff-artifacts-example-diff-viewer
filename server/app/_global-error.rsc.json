@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/_global-error.rsc",
-    "outputFile": ".next-pr/server/app/_global-error.rsc.json",
+    "inputFile": "${workDir}/server/app/_global-error.rsc",
+    "outputFile": "${workDir}/server/app/_global-error.rsc.json",
     "chunkCount": 13
   },
   "chunks": [
