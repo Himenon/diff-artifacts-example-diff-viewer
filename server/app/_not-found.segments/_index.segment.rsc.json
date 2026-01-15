@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "inputFile": "${workDir}/server/app/_not-found.segments/_index.segment.rsc",
+    "outputFile": "${workDir}/server/app/_not-found.segments/_index.segment.rsc.json",
+    "chunkCount": 5
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "type": "model",
+      "id": "1",
+      "timestamp": 0
+    },
+    {
+      "index": 2,
+      "type": "module",
+      "id": "2",
+      "timestamp": 0,
+      "value": [
+        22871,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "default"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "module",
+      "id": "3",
+      "timestamp": 0,
+      "value": [
+        59801,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "default"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "hint",
+      "id": "0",
+      "timestamp": 0,
+      "code": "L",
+      "value": ["/_next/static/chunks/4c710225cce0f990.css", "style"]
+    },
+    {
+      "index": 5,
+      "type": "model",
+      "id": "0",
+      "timestamp": 0,
+      "value": {
+        "buildId": "${BUILD_ID}",
+        "rsc": {
+          "type": {
+            "$$type": "reference",
+            "id": "1",
+            "identifier": "",
+            "type": "Reference"
+          },
+          "key": "c",
+          "props": {
+            "children": [
+              [
+                {
+                  "type": "link",
+                  "key": "0",
+                  "props": {
+                    "rel": "stylesheet",
+                    "href": "/_next/static/chunks/4c710225cce0f990.css",
+                    "precedence": "next"
+                  }
+                }
+              ],
+              {
+                "type": "html",
+                "key": null,
+                "props": {
+                  "lang": "en",
+                  "children": {
+                    "type": "body",
+                    "key": null,
+                    "props": {
+                      "className": "geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable antialiased",
+                      "children": {
+                        "type": {
+                          "$$type": "reference",
+                          "id": "2",
+                          "identifier": "L",
+                          "type": "Lazy node"
+                        },
+                        "key": null,
+                        "props": {
+                          "parallelRouterKey": "children",
+                          "template": {
+                            "type": {
+                              "$$type": "reference",
+                              "id": "3",
+                              "identifier": "L",
+                              "type": "Lazy node"
+                            },
+                            "key": null,
+                            "props": {}
+                          },
+                          "notFound": [
+                            [
+                              {
+                                "type": "title",
+                                "key": null,
+                                "props": {
+                                  "children": "404: This page could not be found."
+                                }
+                              },
+                              {
+                                "type": "div",
+                                "key": null,
+                                "props": {
+                                  "style": {
+                                    "fontFamily": "system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"",
+                                    "height": "100vh",
+                                    "textAlign": "center",
+                                    "display": "flex",
+                                    "flexDirection": "column",
+                                    "alignItems": "center",
+                                    "justifyContent": "center"
+                                  },
+                                  "children": {
+                                    "type": "div",
+                                    "key": null,
+                                    "props": {
+                                      "children": [
+                                        {
+                                          "type": "style",
+                                          "key": null,
+                                          "props": {
+                                            "dangerouslySetInnerHTML": {
+                                              "__html": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "type": "h1",
+                                          "key": null,
+                                          "props": {
+                                            "className": "next-error-h1",
+                                            "style": {
+                                              "display": "inline-block",
+                                              "margin": "0 20px 0 0",
+                                              "padding": "0 23px 0 0",
+                                              "fontSize": 24,
+                                              "fontWeight": 500,
+                                              "verticalAlign": "top",
+                                              "lineHeight": "49px"
+                                            },
+                                            "children": 404
+                                          }
+                                        },
+                                        {
+                                          "type": "div",
+                                          "key": null,
+                                          "props": {
+                                            "style": {
+                                              "display": "inline-block"
+                                            },
+                                            "children": {
+                                              "type": "h2",
+                                              "key": null,
+                                              "props": {
+                                                "style": {
+                                                  "fontSize": 14,
+                                                  "fontWeight": 400,
+                                                  "lineHeight": "49px",
+                                                  "margin": 0
+                                                },
+                                                "children": "This page could not be found."
+                                              }
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              }
+                            ],
+                            []
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "loading": null,
+        "isPartial": false
+      }
+    }
+  ]
+}

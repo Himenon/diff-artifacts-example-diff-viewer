@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "inputFile": "${workDir}/server/app/_global-error.segments/_tree.segment.rsc",
+    "outputFile": "${workDir}/server/app/_global-error.segments/_tree.segment.rsc.json",
+    "chunkCount": 1
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "type": "model",
+      "id": "0",
+      "timestamp": 0,
+      "value": {
+        "buildId": "${BUILD_ID}",
+        "tree": {
+          "name": "",
+          "paramType": null,
+          "paramKey": "",
+          "hasRuntimePrefetch": false,
+          "slots": {
+            "children": {
+              "name": "__PAGE__",
+              "paramType": null,
+              "paramKey": "__PAGE__",
+              "hasRuntimePrefetch": false,
+              "slots": null,
+              "isRootLayout": false
+            }
+          },
+          "isRootLayout": false
+        },
+        "staleTime": 300
+      }
+    }
+  ]
+}
