@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "inputFile": "${workDir}/server/app/_not-found.segments/_tree.segment.rsc",
+    "outputFile": "${workDir}/server/app/_not-found.segments/_tree.segment.rsc.json",
+    "chunkCount": 2
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "type": "hint",
+      "id": "0",
+      "timestamp": 0,
+      "code": "L",
+      "value": ["/_next/static/chunks/ad266ac1e50e4a68.css", "style"]
+    },
+    {
+      "index": 2,
+      "type": "model",
+      "id": "0",
+      "timestamp": 0,
+      "value": {
+        "buildId": "${buildId}",
+        "tree": {
+          "name": "",
+          "paramType": null,
+          "paramKey": "",
+          "hasRuntimePrefetch": false,
+          "slots": {
+            "children": {
+              "name": "/_not-found",
+              "paramType": null,
+              "paramKey": "/_not-found",
+              "hasRuntimePrefetch": false,
+              "slots": {
+                "children": {
+                  "name": "__PAGE__",
+                  "paramType": null,
+                  "paramKey": "__PAGE__",
+                  "hasRuntimePrefetch": false,
+                  "slots": null,
+                  "isRootLayout": false
+                }
+              },
+              "isRootLayout": false
+            }
+          },
+          "isRootLayout": true
+        },
+        "staleTime": 300
+      }
+    }
+  ]
+}
