@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/_global-error.rsc",
-    "outputFile": ".next-pr/server/app/_global-error.rsc.json",
+    "inputFile": "${workDir}/server/app/_global-error.rsc",
+    "outputFile": "${workDir}/server/app/_global-error.rsc.json",
     "chunkCount": 13
   },
   "chunks": [
@@ -90,7 +90,12 @@
       "timestamp": 0,
       "value": {
         "P": null,
-        "b": "w2bhqGQbBNy1IAJUqOEfc",
+        "b": {
+          "$$type": "reference",
+          "id": "NaN",
+          "identifier": "",
+          "type": "Reference"
+        },
         "c": ["", "_global-error"],
         "q": "",
         "i": false,

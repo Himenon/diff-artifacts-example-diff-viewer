@@ -5,8 +5,8 @@
   "devFiles": [],
   "polyfillFiles": [],
   "lowPriorityFiles": [
-    "static/w2bhqGQbBNy1IAJUqOEfc/_ssgManifest.js",
-    "static/w2bhqGQbBNy1IAJUqOEfc/_buildManifest.js"
+    "static/${build_id}/_ssgManifest.js",
+    "static/${build_id}/_buildManifest.js"
   ],
   "rootMainFiles": []
 }
