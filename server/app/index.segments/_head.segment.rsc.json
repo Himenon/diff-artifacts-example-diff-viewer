@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/index.segments/_head.segment.rsc",
-    "outputFile": ".next-pr/server/app/index.segments/_head.segment.rsc.json",
+    "inputFile": "${workDir}/server/app/index.segments/_head.segment.rsc",
+    "outputFile": "${workDir}/server/app/index.segments/_head.segment.rsc.json",
     "chunkCount": 6
   },
   "chunks": [

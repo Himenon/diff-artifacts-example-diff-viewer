@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "inputFile": ".next-pr/server/app/_global-error.segments/__PAGE__.segment.rsc",
-    "outputFile": ".next-pr/server/app/_global-error.segments/__PAGE__.segment.rsc.json",
+    "inputFile": "${workDir}/server/app/_global-error.segments/__PAGE__.segment.rsc",
+    "outputFile": "${workDir}/server/app/_global-error.segments/__PAGE__.segment.rsc.json",
     "chunkCount": 5
   },
   "chunks": [
