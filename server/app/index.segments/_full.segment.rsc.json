@@ -53,7 +53,7 @@
       "id": "0",
       "timestamp": 0,
       "code": "L",
-      "value": ["/_next/static/chunks/ad266ac1e50e4a68.css", "style"]
+      "value": ["/_next/static/chunks/4c710225cce0f990.css", "style"]
     },
     {
       "index": 7,
@@ -129,7 +129,7 @@
                         "key": "0",
                         "props": {
                           "rel": "stylesheet",
-                          "href": "/_next/static/chunks/ad266ac1e50e4a68.css",
+                          "href": "/_next/static/chunks/4c710225cce0f990.css",
                           "precedence": "next"
                         }
                       }
