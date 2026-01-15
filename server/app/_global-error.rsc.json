@@ -1,0 +1,462 @@
+{
+  "metadata": {
+    "inputFile": ".next-pr/server/app/_global-error.rsc",
+    "outputFile": ".next-pr/server/app/_global-error.rsc.json",
+    "chunkCount": 13
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "type": "model",
+      "id": "1",
+      "timestamp": 0
+    },
+    {
+      "index": 2,
+      "type": "module",
+      "id": "2",
+      "timestamp": 0,
+      "value": [
+        22871,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "default"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "module",
+      "id": "3",
+      "timestamp": 0,
+      "value": [
+        59801,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "default"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "module",
+      "id": "4",
+      "timestamp": 0,
+      "value": [
+        98427,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "OutletBoundary"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "model",
+      "id": "5",
+      "timestamp": 0
+    },
+    {
+      "index": 6,
+      "type": "module",
+      "id": "7",
+      "timestamp": 0,
+      "value": [
+        98427,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "ViewportBoundary"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "module",
+      "id": "9",
+      "timestamp": 0,
+      "value": [
+        98427,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "MetadataBoundary"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "module",
+      "id": "b",
+      "timestamp": 0,
+      "value": [
+        32257,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "default"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "model",
+      "id": "0",
+      "timestamp": 0,
+      "value": {
+        "P": null,
+        "b": {
+          "$$type": "reference",
+          "id": "NaN",
+          "identifier": "",
+          "type": "Reference"
+        },
+        "c": ["", "_global-error"],
+        "q": "",
+        "i": false,
+        "f": [
+          [
+            [
+              "",
+              {
+                "children": ["__PAGE__", {}]
+              }
+            ],
+            [
+              {
+                "type": {
+                  "$$type": "reference",
+                  "id": "1",
+                  "identifier": "",
+                  "type": "Reference"
+                },
+                "key": "c",
+                "props": {
+                  "children": [
+                    null,
+                    {
+                      "type": {
+                        "$$type": "reference",
+                        "id": "2",
+                        "identifier": "L",
+                        "type": "Lazy node"
+                      },
+                      "key": null,
+                      "props": {
+                        "parallelRouterKey": "children",
+                        "template": {
+                          "type": {
+                            "$$type": "reference",
+                            "id": "3",
+                            "identifier": "L",
+                            "type": "Lazy node"
+                          },
+                          "key": null,
+                          "props": {}
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "children": [
+                  {
+                    "type": {
+                      "$$type": "reference",
+                      "id": "1",
+                      "identifier": "",
+                      "type": "Reference"
+                    },
+                    "key": "c",
+                    "props": {
+                      "children": [
+                        {
+                          "type": "html",
+                          "key": null,
+                          "props": {
+                            "id": "__next_error__",
+                            "children": [
+                              {
+                                "type": "head",
+                                "key": null,
+                                "props": {
+                                  "children": {
+                                    "type": "title",
+                                    "key": null,
+                                    "props": {
+                                      "children": "500: Internal Server Error."
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "type": "body",
+                                "key": null,
+                                "props": {
+                                  "children": {
+                                    "type": "div",
+                                    "key": null,
+                                    "props": {
+                                      "style": {
+                                        "fontFamily": "system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"",
+                                        "height": "100vh",
+                                        "textAlign": "center",
+                                        "display": "flex",
+                                        "flexDirection": "column",
+                                        "alignItems": "center",
+                                        "justifyContent": "center"
+                                      },
+                                      "children": {
+                                        "type": "div",
+                                        "key": null,
+                                        "props": {
+                                          "style": {
+                                            "lineHeight": "48px"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "style",
+                                              "key": null,
+                                              "props": {
+                                                "dangerouslySetInnerHTML": {
+                                                  "__html": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}\n@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "type": "h1",
+                                              "key": null,
+                                              "props": {
+                                                "className": "next-error-h1",
+                                                "style": {
+                                                  "display": "inline-block",
+                                                  "margin": "0 20px 0 0",
+                                                  "paddingRight": 23,
+                                                  "fontSize": 24,
+                                                  "fontWeight": 500,
+                                                  "verticalAlign": "top"
+                                                },
+                                                "children": "500"
+                                              }
+                                            },
+                                            {
+                                              "type": "div",
+                                              "key": null,
+                                              "props": {
+                                                "style": {
+                                                  "display": "inline-block"
+                                                },
+                                                "children": {
+                                                  "type": "h2",
+                                                  "key": null,
+                                                  "props": {
+                                                    "style": {
+                                                      "fontSize": 14,
+                                                      "fontWeight": 400,
+                                                      "lineHeight": "28px"
+                                                    },
+                                                    "children": "Internal Server Error."
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        null,
+                        {
+                          "type": {
+                            "$$type": "reference",
+                            "id": "4",
+                            "identifier": "L",
+                            "type": "Lazy node"
+                          },
+                          "key": null,
+                          "props": {
+                            "children": {
+                              "type": {
+                                "$$type": "reference",
+                                "id": "5",
+                                "identifier": "",
+                                "type": "Reference"
+                              },
+                              "key": null,
+                              "props": {
+                                "name": "Next.MetadataOutlet",
+                                "children": {
+                                  "$$type": "reference",
+                                  "id": "6",
+                                  "identifier": "@",
+                                  "type": "Promise"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {},
+                  null,
+                  false,
+                  false
+                ]
+              },
+              null,
+              false,
+              false
+            ],
+            {
+              "type": {
+                "$$type": "reference",
+                "id": "1",
+                "identifier": "",
+                "type": "Reference"
+              },
+              "key": "h",
+              "props": {
+                "children": [
+                  null,
+                  {
+                    "type": {
+                      "$$type": "reference",
+                      "id": "7",
+                      "identifier": "L",
+                      "type": "Lazy node"
+                    },
+                    "key": null,
+                    "props": {
+                      "children": {
+                        "$$type": "reference",
+                        "id": "8",
+                        "identifier": "L",
+                        "type": "Lazy node"
+                      }
+                    }
+                  },
+                  {
+                    "type": "div",
+                    "key": null,
+                    "props": {
+                      "hidden": true,
+                      "children": {
+                        "type": {
+                          "$$type": "reference",
+                          "id": "9",
+                          "identifier": "L",
+                          "type": "Lazy node"
+                        },
+                        "key": null,
+                        "props": {
+                          "children": {
+                            "type": {
+                              "$$type": "reference",
+                              "id": "5",
+                              "identifier": "",
+                              "type": "Reference"
+                            },
+                            "key": null,
+                            "props": {
+                              "name": "Next.Metadata",
+                              "children": {
+                                "$$type": "reference",
+                                "id": "a",
+                                "identifier": "L",
+                                "type": "Lazy node"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "meta",
+                    "key": null,
+                    "props": {
+                      "name": "next-size-adjust",
+                      "content": ""
+                    }
+                  }
+                ]
+              }
+            },
+            false
+          ]
+        ],
+        "G": [
+          {
+            "$$type": "reference",
+            "id": "b",
+            "identifier": "",
+            "type": "Reference"
+          },
+          null
+        ],
+        "S": true
+      }
+    },
+    {
+      "index": 10,
+      "type": "model",
+      "id": "8",
+      "timestamp": 0,
+      "value": [
+        {
+          "type": "meta",
+          "key": "0",
+          "props": {
+            "charSet": "utf-8"
+          }
+        },
+        {
+          "type": "meta",
+          "key": "1",
+          "props": {
+            "name": "viewport",
+            "content": "width=device-width, initial-scale=1"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "type": "module",
+      "id": "c",
+      "timestamp": 0,
+      "value": [
+        61212,
+        ["/_next/static/chunks/fec5ea6183d0e55b.js", "/_next/static/chunks/3b60e5197848a126.js"],
+        "IconMark"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "model",
+      "id": "6",
+      "timestamp": 0,
+      "value": null
+    },
+    {
+      "index": 13,
+      "type": "model",
+      "id": "a",
+      "timestamp": 0,
+      "value": [
+        {
+          "type": "link",
+          "key": "0",
+          "props": {
+            "rel": "icon",
+            "href": "/favicon.ico?favicon.0b3bf435.ico",
+            "sizes": "256x256",
+            "type": "image/x-icon"
+          }
+        },
+        {
+          "type": {
+            "$$type": "reference",
+            "id": "c",
+            "identifier": "L",
+            "type": "Lazy node"
+          },
+          "key": "1",
+          "props": {}
+        }
+      ]
+    }
+  ]
+}
