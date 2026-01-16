@@ -7,8 +7,8 @@
     "static/chunks/a6dad97d9634a72d.js"
   ],
   "lowPriorityFiles": [
-    "static/-0SevPWu-9tWXgZEtdt-v/_ssgManifest.js",
-    "static/-0SevPWu-9tWXgZEtdt-v/_buildManifest.js"
+    "static/FIXED_CI_BUILD_ID/_ssgManifest.js",
+    "static/FIXED_CI_BUILD_ID/_buildManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/bafad9af8d6ce776.js",
