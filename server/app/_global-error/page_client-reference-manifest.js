@@ -2,252 +2,252 @@ globalThis.__RSC_MANIFEST = globalThis.__RSC_MANIFEST || {};
 globalThis.__RSC_MANIFEST["/_global-error/page"] = {
   moduleLoading: { prefix: "", crossOrigin: null },
   clientModules: {
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>":
       {
-        id: 32257,
+        id: 13136,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error.js":
       {
-        id: 32257,
+        id: 13136,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/layout-router.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/layout-router.js <module evaluation>":
       {
-        id: 22871,
+        id: 38503,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/layout-router.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/layout-router.js":
       {
-        id: 22871,
+        id: 38503,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/render-from-template-context.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/render-from-template-context.js <module evaluation>":
       {
-        id: 59801,
+        id: 39788,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/render-from-template-context.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/render-from-template-context.js":
       {
-        id: 59801,
+        id: 39788,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-page.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-page.js <module evaluation>":
       {
-        id: 33780,
+        id: 39074,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-page.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-page.js":
       {
-        id: 33780,
+        id: 39074,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-segment.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-segment.js <module evaluation>":
       {
-        id: 11192,
+        id: 8320,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-segment.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/client-segment.js":
       {
-        id: 11192,
+        id: 8320,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/http-access-fallback/error-boundary.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/http-access-fallback/error-boundary.js <module evaluation>":
       {
-        id: 94576,
+        id: 93718,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/http-access-fallback/error-boundary.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/client/components/http-access-fallback/error-boundary.js":
       {
-        id: 94576,
+        id: 93718,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/metadata/generate/icon-mark.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/metadata/generate/icon-mark.js <module evaluation>":
       {
-        id: 61212,
+        id: 92389,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/metadata/generate/icon-mark.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/metadata/generate/icon-mark.js":
       {
-        id: 61212,
+        id: 92389,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/framework/boundary-components.js <module evaluation>":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/framework/boundary-components.js <module evaluation>":
       {
-        id: 98427,
+        id: 3557,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
-    "[project]/node_modules/.pnpm/next@16.1.1_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/framework/boundary-components.js":
+    "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/lib/framework/boundary-components.js":
       {
-        id: 98427,
+        id: 3557,
         name: "*",
         chunks: [
-          "/_next/static/chunks/fec5ea6183d0e55b.js",
-          "/_next/static/chunks/3b60e5197848a126.js",
+          "/_next/static/chunks/0753f09c302e9460.js",
+          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
         ],
         async: false,
       },
   },
   ssrModuleMapping: {
-    32257: {
+    13136: {
       "*": {
-        id: 10589,
+        id: 83619,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    22871: {
+    38503: {
       "*": {
-        id: 3752,
+        id: 58745,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    59801: {
+    39788: {
       "*": {
-        id: 7710,
+        id: 67054,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    33780: {
+    39074: {
       "*": {
-        id: 26692,
+        id: 25366,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    11192: {
+    8320: {
       "*": {
-        id: 64534,
+        id: 2103,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    94576: {
+    93718: {
       "*": {
-        id: 82919,
+        id: 49154,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    61212: {
+    92389: {
       "*": {
-        id: 42033,
+        id: 48554,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
     },
-    98427: {
+    3557: {
       "*": {
-        id: 65702,
+        id: 65108,
         name: "*",
         chunks: [
-          "server/chunks/ssr/[root-of-the-server]__01aded2e._.js",
-          "server/chunks/ssr/41ad5_next_dist_6b7831fe._.js",
+          "server/chunks/ssr/[root-of-the-server]__25420592._.js",
+          "server/chunks/ssr/44e9a_next_dist_24815d04._.js",
         ],
         async: false,
       },
@@ -255,21 +255,21 @@ globalThis.__RSC_MANIFEST["/_global-error/page"] = {
   },
   edgeSSRModuleMapping: {},
   rscModuleMapping: {
-    32257: { "*": { id: 90751, name: "*", chunks: [], async: false } },
-    22871: { "*": { id: 72649, name: "*", chunks: [], async: false } },
-    59801: { "*": { id: 92404, name: "*", chunks: [], async: false } },
-    33780: { "*": { id: 74456, name: "*", chunks: [], async: false } },
-    11192: { "*": { id: 98720, name: "*", chunks: [], async: false } },
-    94576: { "*": { id: 44503, name: "*", chunks: [], async: false } },
-    61212: { "*": { id: 4413, name: "*", chunks: [], async: false } },
-    98427: { "*": { id: 73161, name: "*", chunks: [], async: false } },
+    13136: { "*": { id: 64463, name: "*", chunks: [], async: false } },
+    38503: { "*": { id: 30262, name: "*", chunks: [], async: false } },
+    39788: { "*": { id: 56658, name: "*", chunks: [], async: false } },
+    39074: { "*": { id: 80820, name: "*", chunks: [], async: false } },
+    8320: { "*": { id: 15364, name: "*", chunks: [], async: false } },
+    93718: { "*": { id: 33209, name: "*", chunks: [], async: false } },
+    92389: { "*": { id: 55507, name: "*", chunks: [], async: false } },
+    3557: { "*": { id: 28272, name: "*", chunks: [], async: false } },
   },
   edgeRscModuleMapping: {},
   entryCSSFiles: { "[project]/app/favicon.ico": [] },
   entryJSFiles: {
     "[project]/app/favicon.ico": [
-      "static/chunks/fec5ea6183d0e55b.js",
-      "static/chunks/3b60e5197848a126.js",
+      "static/chunks/0753f09c302e9460.js",
+      "static/chunks/f2e3cd9afc1f1cab.js",
     ],
   },
 };
