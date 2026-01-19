@@ -1,4 +1,4 @@
-// File: /home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/page.tsx
+// File: /home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/page.tsx
 import * as entry from "../../../src/app/page.js";
 import type {
   ResolvingMetadata,

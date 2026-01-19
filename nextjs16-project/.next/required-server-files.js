@@ -115,7 +115,7 @@ self.__SERVER_FILES_MANIFEST = {
       isExperimentalCompile: false,
     },
   },
-  appDir: "/home/runner/work/compare-action/compare-action/apps/nextjs16-project",
+  appDir: "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs16-project",
   relativeAppDir: "apps/nextjs16-project",
   files: [
     ".next/routes-manifest.json",

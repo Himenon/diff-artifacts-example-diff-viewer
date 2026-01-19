@@ -39,7 +39,7 @@
         Object.assign(t.default, t),
         (e.exports = t.default));
     },
-    2018: (e, t, l) => {
+    7510: (e, t, l) => {
       (window.__NEXT_P = window.__NEXT_P || []).push([
         "/_not-found/page",
         function () {
@@ -119,6 +119,6 @@
     },
   },
   (e) => {
-    (e.O(0, [803, 388, 358], () => e((e.s = 2018))), (_N_E = e.O()));
+    (e.O(0, [803, 388, 358], () => e((e.s = 7510))), (_N_E = e.O()));
   },
 ]);

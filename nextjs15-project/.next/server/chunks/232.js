@@ -4,7 +4,7 @@
     34: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-segment.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-segment.js",
       );
     },
     54: (a, b) => {
@@ -310,7 +310,7 @@
     269: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/http-access-fallback/error-boundary.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/http-access-fallback/error-boundary.js",
       );
     },
     352: (a, b) => {
@@ -2570,7 +2570,7 @@ Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
     2173: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/builtin/global-error.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/builtin/global-error.js",
       );
     },
     2195: (a, b) => {
@@ -6597,13 +6597,13 @@ ${b}`,
     4409: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/metadata-boundary.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/metadata-boundary.js",
       );
     },
     4451: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/render-from-template-context.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/render-from-template-context.js",
       );
     },
     4517: (a, b, c) => {
@@ -8233,7 +8233,7 @@ ${b}`
     5753: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/layout-router.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/layout-router.js",
       );
     },
     5795: (a, b, c) => {
@@ -8689,7 +8689,7 @@ ${b}`
     6249: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/lib/metadata/generate/icon-mark.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/lib/metadata/generate/icon-mark.js",
       );
     },
     6300: (a, b, c) => {
@@ -9108,7 +9108,7 @@ ${b}`
     7041: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/async-metadata.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/async-metadata.js",
       );
     },
     7109: (a, b) => {
@@ -10736,7 +10736,7 @@ ${b}`
     8436: (a, b, c) => {
       let { createProxy: d } = c(7132);
       a.exports = d(
-        "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-page.js",
+        "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-page.js",
       );
     },
     8487: (a) => {

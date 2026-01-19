@@ -7,7 +7,7 @@
     "static/chunks/webpack-f41b8329a9c5beaf.js",
     "static/chunks/d8e5c5f8-09d7fe2dfa2a814e.js",
     "static/chunks/388-2951aa7835b55bc1.js",
-    "static/chunks/main-app-a339a50c02a72cee.js",
+    "static/chunks/main-app-b7644fc403d4db03.js",
   ],
   rootMainFilesTree: {},
   pages: {

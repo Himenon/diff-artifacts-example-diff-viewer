@@ -15,63 +15,64 @@ globalThis.__RSC_MANIFEST["/page"] = {
   },
   edgeSSRModuleMapping: {},
   clientModules: {
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/builtin/global-error.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/builtin/global-error.js":
       { id: 6625, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/builtin/global-error.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/builtin/global-error.js":
       { id: 6625, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-page.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-page.js":
       { id: 1062, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/client-page.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/client-page.js":
       { id: 1062, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-segment.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/client-segment.js":
       { id: 8034, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/client-segment.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/client-segment.js":
       { id: 8034, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/http-access-fallback/error-boundary.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/http-access-fallback/error-boundary.js":
       { id: 4823, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/http-access-fallback/error-boundary.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/http-access-fallback/error-boundary.js":
       { id: 4823, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/layout-router.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/layout-router.js":
       { id: 9931, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/layout-router.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/layout-router.js":
       { id: 9931, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/async-metadata.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/async-metadata.js":
       { id: 7079, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/metadata/async-metadata.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/metadata/async-metadata.js":
       { id: 7079, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/metadata-boundary.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/metadata/metadata-boundary.js":
       { id: 3113, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/metadata/metadata-boundary.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/metadata/metadata-boundary.js":
       { id: 3113, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/render-from-template-context.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/components/render-from-template-context.js":
       { id: 4727, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/render-from-template-context.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/components/render-from-template-context.js":
       { id: 4727, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/lib/metadata/generate/icon-mark.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/lib/metadata/generate/icon-mark.js":
       { id: 9959, name: "*", chunks: [], async: false },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/lib/metadata/generate/icon-mark.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/lib/metadata/generate/icon-mark.js":
       { id: 9959, name: "*", chunks: [], async: false },
-    '/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"Geist","arguments":[{"variable":"--font-geist-sans","subsets":["latin"]}],"variableName":"geistSans"}':
+    '/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"Geist","arguments":[{"variable":"--font-geist-sans","subsets":["latin"]}],"variableName":"geistSans"}':
       {
         id: 1363,
         name: "*",
-        chunks: ["177", "static/chunks/app/layout-f859c86650616257.js"],
+        chunks: ["177", "static/chunks/app/layout-40d7b90900e92783.js"],
         async: false,
       },
-    '/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"Geist_Mono","arguments":[{"variable":"--font-geist-mono","subsets":["latin"]}],"variableName":"geistMono"}':
+    '/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"Geist_Mono","arguments":[{"variable":"--font-geist-mono","subsets":["latin"]}],"variableName":"geistMono"}':
       {
         id: 7081,
         name: "*",
-        chunks: ["177", "static/chunks/app/layout-f859c86650616257.js"],
+        chunks: ["177", "static/chunks/app/layout-40d7b90900e92783.js"],
         async: false,
       },
-    "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/globals.css": {
-      id: 8819,
-      name: "*",
-      chunks: ["177", "static/chunks/app/layout-f859c86650616257.js"],
-      async: false,
-    },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/image-component.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/globals.css":
+      {
+        id: 8819,
+        name: "*",
+        chunks: ["177", "static/chunks/app/layout-40d7b90900e92783.js"],
+        async: false,
+      },
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/image-component.js":
       {
         id: 687,
         name: "*",
@@ -79,11 +80,11 @@ globalThis.__RSC_MANIFEST["/page"] = {
           "687",
           "static/chunks/687-1d08e03151d7a4b2.js",
           "974",
-          "static/chunks/app/page-3b8a52884821fcb5.js",
+          "static/chunks/app/page-be6412e1107c2e1a.js",
         ],
         async: false,
       },
-    "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/image-component.js":
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/esm/client/image-component.js":
       {
         id: 687,
         name: "*",
@@ -91,17 +92,18 @@ globalThis.__RSC_MANIFEST["/page"] = {
           "687",
           "static/chunks/687-1d08e03151d7a4b2.js",
           "974",
-          "static/chunks/app/page-3b8a52884821fcb5.js",
+          "static/chunks/app/page-be6412e1107c2e1a.js",
         ],
         async: false,
       },
   },
   entryCSSFiles: {
-    "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/": [],
-    "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/layout": [
-      { inlined: false, path: "static/css/29129885c6bb1b6e.css" },
-    ],
-    "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/page": [],
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/":
+      [],
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/layout":
+      [{ inlined: false, path: "static/css/29129885c6bb1b6e.css" }],
+    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/page":
+      [],
   },
   rscModuleMapping: {
     687: { "*": { id: "587", name: "*", chunks: [], async: false } },

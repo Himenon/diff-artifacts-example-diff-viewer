@@ -148,7 +148,7 @@
       587: (a, b, c) => {
         let { createProxy: d } = c(7132);
         a.exports = d(
-          "/home/runner/work/compare-action/compare-action/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/image-component.js",
+          "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/image-component.js",
         );
       },
       593: (a, b, c) => {
@@ -193,6 +193,7 @@
             },
           }));
       },
+      816: () => {},
       846: (a) => {
         "use strict";
         a.exports = require("next/dist/compiled/next-server/app-page.runtime.prod.js");
@@ -212,17 +213,6 @@
             url: (0, d.fillMetadataSegment)(".", await a.params, "favicon.ico") + "",
           },
         ];
-      },
-      1201: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 2173, 23)),
-          Promise.resolve().then(c.t.bind(c, 8436, 23)),
-          Promise.resolve().then(c.t.bind(c, 34, 23)),
-          Promise.resolve().then(c.t.bind(c, 269, 23)),
-          Promise.resolve().then(c.t.bind(c, 5753, 23)),
-          Promise.resolve().then(c.t.bind(c, 7041, 23)),
-          Promise.resolve().then(c.t.bind(c, 4409, 23)),
-          Promise.resolve().then(c.t.bind(c, 4451, 23)),
-          Promise.resolve().then(c.t.bind(c, 6249, 23)));
       },
       1358: (a, b) => {
         "use strict";
@@ -257,17 +247,6 @@
             unoptimized: !1,
           };
       },
-      1473: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 4403, 23)),
-          Promise.resolve().then(c.t.bind(c, 6466, 23)),
-          Promise.resolve().then(c.t.bind(c, 6300, 23)),
-          Promise.resolve().then(c.t.bind(c, 7435, 23)),
-          Promise.resolve().then(c.t.bind(c, 7579, 23)),
-          Promise.resolve().then(c.t.bind(c, 9699, 23)),
-          Promise.resolve().then(c.t.bind(c, 1283, 23)),
-          Promise.resolve().then(c.t.bind(c, 2717, 23)),
-          Promise.resolve().then(c.bind(c, 1003)));
-      },
       1475: (a, b) => {
         "use strict";
         function c(a) {
@@ -299,9 +278,6 @@
           }),
           (c.__next_img_default = !0));
         let d = c;
-      },
-      1545: (a, b, c) => {
-        Promise.resolve().then(c.t.bind(c, 2957, 23));
       },
       2028: (a, b) => {
         "use strict";
@@ -336,7 +312,9 @@
             unoptimized: !1,
           };
       },
-      2516: () => {},
+      2410: (a, b, c) => {
+        Promise.resolve().then(c.t.bind(c, 2957, 23));
+      },
       2957: (a, b, c) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
@@ -534,6 +512,17 @@
         "use strict";
         a.exports = require("next/dist/server/app-render/work-unit-async-storage.external.js");
       },
+      3037: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 2173, 23)),
+          Promise.resolve().then(c.t.bind(c, 8436, 23)),
+          Promise.resolve().then(c.t.bind(c, 34, 23)),
+          Promise.resolve().then(c.t.bind(c, 269, 23)),
+          Promise.resolve().then(c.t.bind(c, 5753, 23)),
+          Promise.resolve().then(c.t.bind(c, 7041, 23)),
+          Promise.resolve().then(c.t.bind(c, 4409, 23)),
+          Promise.resolve().then(c.t.bind(c, 4451, 23)),
+          Promise.resolve().then(c.t.bind(c, 6249, 23)));
+      },
       3082: (a, b) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
@@ -545,11 +534,7 @@
           }));
         let c = (a) => {};
       },
-      3295: (a) => {
-        "use strict";
-        a.exports = require("next/dist/server/app-render/after-task-async-storage.external.js");
-      },
-      3373: (a, b, c) => {
+      3249: (a, b, c) => {
         "use strict";
         (c.r(b),
           c.d(b, {
@@ -611,7 +596,7 @@
                   {
                     page: [
                       () => Promise.resolve().then(c.bind(c, 347)),
-                      "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/page.tsx",
+                      "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/page.tsx",
                     ],
                     metadata: {
                       icon: [
@@ -628,7 +613,7 @@
               {
                 layout: [
                   () => Promise.resolve().then(c.bind(c, 5983)),
-                  "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/layout.tsx",
+                  "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/layout.tsx",
                 ],
                 "global-error": [
                   () => Promise.resolve().then(c.t.bind(c, 2173, 23)),
@@ -657,7 +642,7 @@
             ],
           }.children,
           H = [
-            "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/page.tsx",
+            "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/page.tsx",
           ],
           I = { require: c, loadChunk: () => Promise.resolve() },
           J = new d.AppPageRouteModule({
@@ -1226,6 +1211,10 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           }
         }
       },
+      3295: (a) => {
+        "use strict";
+        a.exports = require("next/dist/server/app-render/after-task-async-storage.external.js");
+      },
       3873: (a) => {
         "use strict";
         a.exports = require("path");
@@ -1543,6 +1532,9 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         let d = c;
       },
       6231: () => {},
+      6413: (a, b, c) => {
+        Promise.resolve().then(c.t.bind(c, 587, 23));
+      },
       6439: (a) => {
         "use strict";
         a.exports = require("next/dist/shared/lib/no-fallback-error.external");
@@ -1682,6 +1674,7 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
             },
           }));
       },
+      7792: () => {},
       8018: (a, b) => {
         "use strict";
         function c(a) {
@@ -1859,7 +1852,17 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           Object.assign(b.default, b),
           (a.exports = b.default));
       },
-      9364: () => {},
+      9533: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 4403, 23)),
+          Promise.resolve().then(c.t.bind(c, 6466, 23)),
+          Promise.resolve().then(c.t.bind(c, 6300, 23)),
+          Promise.resolve().then(c.t.bind(c, 7435, 23)),
+          Promise.resolve().then(c.t.bind(c, 7579, 23)),
+          Promise.resolve().then(c.t.bind(c, 9699, 23)),
+          Promise.resolve().then(c.t.bind(c, 1283, 23)),
+          Promise.resolve().then(c.t.bind(c, 2717, 23)),
+          Promise.resolve().then(c.bind(c, 1003)));
+      },
       9587: (a, b, c) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
@@ -2120,9 +2123,6 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           };
         }
       },
-      9689: (a, b, c) => {
-        Promise.resolve().then(c.t.bind(c, 587, 23));
-      },
       9959: (a, b, c) => {
         "use strict";
         a.exports = c(5745).vendored.contexts.AmpContext;
@@ -2130,6 +2130,6 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
     }));
   var b = require("../webpack-runtime.js");
   b.C(a);
-  var c = b.X(0, [169, 232], () => b((b.s = 3373)));
+  var c = b.X(0, [169, 232], () => b((b.s = 3249)));
   module.exports = c;
 })();

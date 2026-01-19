@@ -7,6 +7,7 @@
         "use strict";
         a.exports = require("next/dist/shared/lib/router/utils/app-paths");
       },
+      816: () => {},
       846: (a) => {
         "use strict";
         a.exports = require("next/dist/compiled/next-server/app-page.runtime.prod.js");
@@ -27,18 +28,7 @@
           },
         ];
       },
-      1201: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 2173, 23)),
-          Promise.resolve().then(c.t.bind(c, 8436, 23)),
-          Promise.resolve().then(c.t.bind(c, 34, 23)),
-          Promise.resolve().then(c.t.bind(c, 269, 23)),
-          Promise.resolve().then(c.t.bind(c, 5753, 23)),
-          Promise.resolve().then(c.t.bind(c, 7041, 23)),
-          Promise.resolve().then(c.t.bind(c, 4409, 23)),
-          Promise.resolve().then(c.t.bind(c, 4451, 23)),
-          Promise.resolve().then(c.t.bind(c, 6249, 23)));
-      },
-      1450: (a, b, c) => {
+      1102: (a, b, c) => {
         "use strict";
         (c.r(b),
           c.d(b, {
@@ -114,7 +104,7 @@
               {
                 layout: [
                   () => Promise.resolve().then(c.bind(c, 5983)),
-                  "/home/runner/work/compare-action/compare-action/apps/nextjs15-project/src/app/layout.tsx",
+                  "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/layout.tsx",
                 ],
                 "global-error": [
                   () => Promise.resolve().then(c.t.bind(c, 2173, 23)),
@@ -706,21 +696,20 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           }
         }
       },
-      1473: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 4403, 23)),
-          Promise.resolve().then(c.t.bind(c, 6466, 23)),
-          Promise.resolve().then(c.t.bind(c, 6300, 23)),
-          Promise.resolve().then(c.t.bind(c, 7435, 23)),
-          Promise.resolve().then(c.t.bind(c, 7579, 23)),
-          Promise.resolve().then(c.t.bind(c, 9699, 23)),
-          Promise.resolve().then(c.t.bind(c, 1283, 23)),
-          Promise.resolve().then(c.t.bind(c, 2717, 23)),
-          Promise.resolve().then(c.bind(c, 1003)));
-      },
-      2516: () => {},
       3033: (a) => {
         "use strict";
         a.exports = require("next/dist/server/app-render/work-unit-async-storage.external.js");
+      },
+      3037: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 2173, 23)),
+          Promise.resolve().then(c.t.bind(c, 8436, 23)),
+          Promise.resolve().then(c.t.bind(c, 34, 23)),
+          Promise.resolve().then(c.t.bind(c, 269, 23)),
+          Promise.resolve().then(c.t.bind(c, 5753, 23)),
+          Promise.resolve().then(c.t.bind(c, 7041, 23)),
+          Promise.resolve().then(c.t.bind(c, 4409, 23)),
+          Promise.resolve().then(c.t.bind(c, 4451, 23)),
+          Promise.resolve().then(c.t.bind(c, 6249, 23)));
       },
       3295: (a) => {
         "use strict";
@@ -759,6 +748,7 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         "use strict";
         a.exports = require("next/dist/shared/lib/router/utils/is-bot");
       },
+      7792: () => {},
       8354: (a) => {
         "use strict";
         a.exports = require("util");
@@ -771,10 +761,20 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         "use strict";
         a.exports = require("next/dist/server/app-render/work-async-storage.external.js");
       },
-      9364: () => {},
+      9533: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 4403, 23)),
+          Promise.resolve().then(c.t.bind(c, 6466, 23)),
+          Promise.resolve().then(c.t.bind(c, 6300, 23)),
+          Promise.resolve().then(c.t.bind(c, 7435, 23)),
+          Promise.resolve().then(c.t.bind(c, 7579, 23)),
+          Promise.resolve().then(c.t.bind(c, 9699, 23)),
+          Promise.resolve().then(c.t.bind(c, 1283, 23)),
+          Promise.resolve().then(c.t.bind(c, 2717, 23)),
+          Promise.resolve().then(c.bind(c, 1003)));
+      },
     }));
   var b = require("../../webpack-runtime.js");
   b.C(a);
-  var c = b.X(0, [169, 232], () => b((b.s = 1450)));
+  var c = b.X(0, [169, 232], () => b((b.s = 1102)));
   module.exports = c;
 })();

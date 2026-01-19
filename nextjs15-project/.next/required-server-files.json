@@ -72,7 +72,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/home/runner/work/compare-action/compare-action",
+    "outputFileTracingRoot": "/home/runner/work/diff-artifacts-example/diff-artifacts-example",
     "experimental": {
       "useSkewCookie": false,
       "nodeMiddleware": false,
@@ -264,10 +264,10 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
     "turbopack": {
-      "root": "/home/runner/work/compare-action/compare-action"
+      "root": "/home/runner/work/diff-artifacts-example/diff-artifacts-example"
     }
   },
-  "appDir": "/home/runner/work/compare-action/compare-action/apps/nextjs15-project",
+  "appDir": "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project",
   "relativeAppDir": "apps/nextjs15-project",
   "files": [
     ".next/routes-manifest.json",

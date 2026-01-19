@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:I[9931,[],""]
 3:I[4727,[],""]
-4:I[687,["687","static/chunks/687-1d08e03151d7a4b2.js","974","static/chunks/app/page-3b8a52884821fcb5.js"],"Image"]
+4:I[687,["687","static/chunks/687-1d08e03151d7a4b2.js","974","static/chunks/app/page-be6412e1107c2e1a.js"],"Image"]
 a:I[6625,[],""]
 :HL["/_next/static/media/4cf2300e9c8272f7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/93f479601ee12b01-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
