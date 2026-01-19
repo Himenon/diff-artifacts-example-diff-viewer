@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "593ae941-c80a-3d47-c79f-aab0d70be412");
+  } catch (e) {}
+})();
 module.exports = [
   93695,
   (a, b, c) => {
@@ -574,4 +590,5 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
   },
 ];
 
+//# debugId=593ae941-c80a-3d47-c79f-aab0d70be412
 //# sourceMappingURL=%5Broot-of-the-server%5D__e9993495._.js.map

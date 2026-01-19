@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "1376ebdd-8c5e-919b-0972-46b1ba2ad474");
+  } catch (e) {}
+})();
 (globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([
   "object" == typeof document ? document.currentScript : void 0,
   70218,
@@ -8179,3 +8195,5 @@ ${t}`
       c = o[u.ROOT_LAYOUT_BOUNDARY_NAME.slice(0)];
   },
 ]);
+
+//# debugId=1376ebdd-8c5e-919b-0972-46b1ba2ad474

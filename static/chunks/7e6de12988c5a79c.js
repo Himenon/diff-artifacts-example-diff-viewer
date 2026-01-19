@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "c15db588-c1e6-7ef7-87f8-c56cd321e2f3");
+  } catch (e) {}
+})();
 (globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([
   "object" == typeof document ? document.currentScript : void 0,
   63201,
@@ -792,3 +808,5 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
       (t.exports = r.default));
   },
 ]);
+
+//# debugId=c15db588-c1e6-7ef7-87f8-c56cd321e2f3

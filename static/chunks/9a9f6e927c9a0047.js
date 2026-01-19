@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "6015515c-1959-51a9-1730-43a2c6c52251");
+  } catch (e) {}
+})();
 (globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([
   "object" == typeof document ? document.currentScript : void 0,
   64377,
@@ -1483,3 +1499,5 @@
       a = () => ("u" > typeof window ? null : (0, n.jsx)("meta", { name: "«nxt-icon»" }));
   },
 ]);
+
+//# debugId=6015515c-1959-51a9-1730-43a2c6c52251

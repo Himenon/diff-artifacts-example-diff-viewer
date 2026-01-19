@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "7de27b3f-79cf-e34b-ee4c-3a01d2a0a17c");
+  } catch (e) {}
+})();
 module.exports = [
   93695,
   (a, b, c) => {
@@ -51,4 +67,5 @@ module.exports = [
   },
 ];
 
+//# debugId=7de27b3f-79cf-e34b-ee4c-3a01d2a0a17c
 //# sourceMappingURL=%5Broot-of-the-server%5D__a90b0b81._.js.map

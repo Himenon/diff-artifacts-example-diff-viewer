@@ -7,8 +7,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 38503,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -17,8 +17,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 38503,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -27,8 +27,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 39788,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -37,8 +37,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 39788,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -47,8 +47,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 39074,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -57,8 +57,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 39074,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -67,8 +67,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 8320,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -77,8 +77,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 8320,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -87,8 +87,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 93718,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -97,8 +97,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 93718,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -107,8 +107,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 92389,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -117,8 +117,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 92389,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -127,8 +127,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 3557,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -137,8 +137,8 @@ globalThis.__RSC_MANIFEST["/page"] = {
         id: 3557,
         name: "*",
         chunks: [
-          "/_next/static/chunks/0753f09c302e9460.js",
-          "/_next/static/chunks/f2e3cd9afc1f1cab.js",
+          "/_next/static/chunks/9c5ab3ece558f791.js",
+          "/_next/static/chunks/9a9f6e927c9a0047.js",
         ],
         async: false,
       },
@@ -147,9 +147,9 @@ globalThis.__RSC_MANIFEST["/page"] = {
     "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error.js":
       { id: 13136, name: "*", chunks: [], async: false },
     "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/image-component.js <module evaluation>":
-      { id: 34601, name: "*", chunks: ["/_next/static/chunks/5d7643032a3e97b0.js"], async: false },
+      { id: 34601, name: "*", chunks: ["/_next/static/chunks/7e6de12988c5a79c.js"], async: false },
     "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/image-component.js":
-      { id: 34601, name: "*", chunks: ["/_next/static/chunks/5d7643032a3e97b0.js"], async: false },
+      { id: 34601, name: "*", chunks: ["/_next/static/chunks/7e6de12988c5a79c.js"], async: false },
   },
   ssrModuleMapping: {
     38503: {
@@ -275,12 +275,12 @@ globalThis.__RSC_MANIFEST["/page"] = {
   },
   entryJSFiles: {
     "[project]/apps/nextjs16-project/app/favicon.ico": [
-      "static/chunks/0753f09c302e9460.js",
-      "static/chunks/f2e3cd9afc1f1cab.js",
+      "static/chunks/9c5ab3ece558f791.js",
+      "static/chunks/9a9f6e927c9a0047.js",
     ],
     "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error":
       [],
     "[project]/apps/nextjs16-project/app/layout": [],
-    "[project]/apps/nextjs16-project/app/page": ["static/chunks/5d7643032a3e97b0.js"],
+    "[project]/apps/nextjs16-project/app/page": ["static/chunks/7e6de12988c5a79c.js"],
   },
 };

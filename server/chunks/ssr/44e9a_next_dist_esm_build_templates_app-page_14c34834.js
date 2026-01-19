@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "90f91c92-13e5-4f73-e78b-53221811722f");
+  } catch (e) {}
+})();
 module.exports = [
   40093,
   (a) => {
@@ -825,4 +841,5 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
   },
 ];
 
+//# debugId=90f91c92-13e5-4f73-e78b-53221811722f
 //# sourceMappingURL=44e9a_next_dist_esm_build_templates_app-page_14c34834.js.map

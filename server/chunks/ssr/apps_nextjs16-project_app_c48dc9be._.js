@@ -1,3 +1,19 @@
+!(function () {
+  try {
+    var e =
+        "undefined" != typeof globalThis
+          ? globalThis
+          : "undefined" != typeof global
+            ? global
+            : "undefined" != typeof window
+              ? window
+              : "undefined" != typeof self
+                ? self
+                : {},
+      n = new e.Error().stack;
+    n && ((e._debugIds || (e._debugIds = {}))[n] = "8e6781c9-a60c-ae5e-02e9-19b38825be41");
+  } catch (e) {}
+})();
 module.exports = [
   34657,
   (a) => {
@@ -11,4 +27,5 @@ module.exports = [
   },
 ];
 
+//# debugId=8e6781c9-a60c-ae5e-02e9-19b38825be41
 //# sourceMappingURL=apps_nextjs16-project_app_c48dc9be._.js.map
