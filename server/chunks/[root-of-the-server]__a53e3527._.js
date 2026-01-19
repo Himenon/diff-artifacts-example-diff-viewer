@@ -4773,7 +4773,7 @@ ${e}`
       (t.after = r.after),
       (t.connection = r.connection));
   },
-  22630,
+  21966,
   (A) => {
     "use strict";
     let e, t, r;
@@ -6375,8 +6375,8 @@ ${e}`
         },
       });
     }
-    A.s(["GET", () => ep, "dynamic", 0, "force-static"], 30067);
-    var eh = A.i(30067);
+    A.s(["GET", () => ep, "dynamic", 0, "force-static"], 37619);
+    var eh = A.i(37619);
     let eg = new v.AppRouteRouteModule({
         definition: {
           kind: y.APP_ROUTE,
@@ -6387,7 +6387,7 @@ ${e}`
         },
         distDir: ".next",
         relativeProjectDir: "",
-        resolvedPagePath: "[project]/app/favicon--route-entry.js",
+        resolvedPagePath: "[project]/apps/nextjs16-project/app/favicon--route-entry.js",
         nextConfigOutput: "",
         userland: eh,
       }),
@@ -7292,9 +7292,9 @@ ${e}`
         "workUnitAsyncStorage",
         () => ew,
       ],
-      22630,
+      21966,
     );
   },
 ];
 
-//# sourceMappingURL=%5Broot-of-the-server%5D__54aa60e0._.js.map
+//# sourceMappingURL=%5Broot-of-the-server%5D__a53e3527._.js.map

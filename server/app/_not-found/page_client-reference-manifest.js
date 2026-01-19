@@ -266,14 +266,16 @@ globalThis.__RSC_MANIFEST["/_not-found/page"] = {
   },
   edgeRscModuleMapping: {},
   entryCSSFiles: {
-    "[project]/app/favicon.ico": [],
-    "[project]/app/layout": [{ path: "static/chunks/d4e4af2774be79cf.css", inlined: false }],
+    "[project]/apps/nextjs16-project/app/favicon.ico": [],
+    "[project]/apps/nextjs16-project/app/layout": [
+      { path: "static/chunks/f1195dc2135dd704.css", inlined: false },
+    ],
   },
   entryJSFiles: {
-    "[project]/app/favicon.ico": [
+    "[project]/apps/nextjs16-project/app/favicon.ico": [
       "static/chunks/0753f09c302e9460.js",
       "static/chunks/f2e3cd9afc1f1cab.js",
     ],
-    "[project]/app/layout": [],
+    "[project]/apps/nextjs16-project/app/layout": [],
   },
 };

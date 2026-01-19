@@ -12,9 +12,9 @@ module.exports = [
       return a && a.__esModule ? a : { default: a };
     };
   },
-  70864,
+  2660,
   (a) => {
-    a.n(a.i(33290));
+    a.n(a.i(81264));
   },
   7120,
   (a) => {
@@ -483,7 +483,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
   (a, b, c) => {
     b.exports = a.r(95216);
   },
-  50708,
+  80002,
   (a) => {
     "use strict";
     var b = a.i(85497),
@@ -574,4 +574,4 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
   },
 ];
 
-//# sourceMappingURL=%5Broot-of-the-server%5D__cf506bdf._.js.map
+//# sourceMappingURL=%5Broot-of-the-server%5D__e9993495._.js.map

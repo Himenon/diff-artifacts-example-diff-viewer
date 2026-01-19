@@ -17,7 +17,7 @@ module.exports = [
 
     module.exports = mod;
   },
-  "[project]/postcss.config.mjs [postcss] (ecmascript)",
+  "[project]/apps/nextjs16-project/postcss.config.mjs [postcss] (ecmascript)",
   (__turbopack_context__) => {
     "use strict";
 
@@ -112,7 +112,7 @@ module.exports = [
       return Array.from(readEnvVars);
     }
   },
-  '[turbopack-node]/transforms/postcss.ts { CONFIG => "[project]/postcss.config.mjs [postcss] (ecmascript)" } [postcss] (ecmascript)',
+  '[turbopack-node]/transforms/postcss.ts { CONFIG => "[project]/apps/nextjs16-project/postcss.config.mjs [postcss] (ecmascript)" } [postcss] (ecmascript)',
   (__turbopack_context__) => {
     "use strict";
 
@@ -123,14 +123,16 @@ module.exports = [
         "[project]/node_modules/.pnpm/postcss@8.4.31/node_modules/postcss/lib/postcss.mjs [postcss] (ecmascript)",
       );
     // @ts-ignore
-    var __TURBOPACK__imported__module__$5b$project$5d2f$postcss$2e$config$2e$mjs__$5b$postcss$5d$__$28$ecmascript$29$__ =
-      __turbopack_context__.i("[project]/postcss.config.mjs [postcss] (ecmascript)");
+    var __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$nextjs16$2d$project$2f$postcss$2e$config$2e$mjs__$5b$postcss$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/apps/nextjs16-project/postcss.config.mjs [postcss] (ecmascript)",
+      );
     var __TURBOPACK__imported__module__$5b$turbopack$2d$node$5d2f$transforms$2f$transforms$2e$ts__$5b$postcss$5d$__$28$ecmascript$29$__ =
       __turbopack_context__.i("[turbopack-node]/transforms/transforms.ts [postcss] (ecmascript)");
     let processor;
     const init = async (ipc) => {
       let config =
-        __TURBOPACK__imported__module__$5b$project$5d2f$postcss$2e$config$2e$mjs__$5b$postcss$5d$__$28$ecmascript$29$__[
+        __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$nextjs16$2d$project$2f$postcss$2e$config$2e$mjs__$5b$postcss$5d$__$28$ecmascript$29$__[
           "default"
         ];
       if (typeof config === "function") {
@@ -264,4 +266,4 @@ module.exports = [
   },
 ];
 
-//# sourceMappingURL=%5Broot-of-the-server%5D__51225daf._.js.map
+//# sourceMappingURL=%5Broot-of-the-server%5D__c26561c7._.js.map

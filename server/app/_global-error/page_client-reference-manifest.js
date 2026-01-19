@@ -265,9 +265,9 @@ globalThis.__RSC_MANIFEST["/_global-error/page"] = {
     3557: { "*": { id: 28272, name: "*", chunks: [], async: false } },
   },
   edgeRscModuleMapping: {},
-  entryCSSFiles: { "[project]/app/favicon.ico": [] },
+  entryCSSFiles: { "[project]/apps/nextjs16-project/app/favicon.ico": [] },
   entryJSFiles: {
-    "[project]/app/favicon.ico": [
+    "[project]/apps/nextjs16-project/app/favicon.ico": [
       "static/chunks/0753f09c302e9460.js",
       "static/chunks/f2e3cd9afc1f1cab.js",
     ],

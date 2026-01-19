@@ -1,13 +1,17 @@
 module.exports = [
-  97255,
+  78685,
   (a) => {
-    a.n(a.i(13026));
+    a.n(a.i(80114));
   },
-  22340,
+  31405,
+  (a) => {
+    a.n(a.i(80002));
+  },
+  16929,
   (a) => {
     "use strict";
     var b = a.i(8624),
-      c = a.i(62291),
+      c = a.i(44860),
       d = a.i(85939),
       e = a.i(2310),
       f = a.i(61299),
@@ -33,7 +37,7 @@ module.exports = [
       y = a.i(98424),
       z = a.i(94943),
       A = a.i(93695),
-      B = a.i(76391);
+      B = a.i(78685);
     a.i(2128);
     var C = a.i(64840),
       D = a.i(50526),
@@ -48,10 +52,7 @@ module.exports = [
             {},
             {
               metadata: {},
-              page: [
-                () => a.r(97255),
-                "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/app-error.js",
-              ],
+              page: [() => a.r(31405), "[project]/apps/nextjs16-project/app/page.tsx"],
             },
           ],
         },
@@ -69,14 +70,31 @@ module.exports = [
               ],
             ],
           },
+          layout: [() => a.r(2660), "[project]/apps/nextjs16-project/app/layout.tsx"],
+          "not-found": [
+            () => a.r(7120),
+            "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/not-found.js",
+          ],
+          forbidden: [
+            () => a.r(21955),
+            "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/forbidden.js",
+          ],
+          unauthorized: [
+            () => a.r(37772),
+            "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/unauthorized.js",
+          ],
+          "global-error": [
+            () => a.r(78685),
+            "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error.js",
+          ],
         },
       ],
       I = { require: a.r.bind(a), loadChunk: a.l.bind(a) },
       J = new d.AppPageRouteModule({
         definition: {
           kind: e.RouteKind.APP_PAGE,
-          page: "/_global-error/page",
-          pathname: "/_global-error",
+          page: "/page",
+          pathname: "/",
           bundlePath: "",
           filename: "",
           appPaths: [],
@@ -89,7 +107,7 @@ module.exports = [
       var d;
       J.isDev && (0, h.addRequestMeta)(a, "devRequestTimingInternalsEnd", process.hrtime.bigint());
       let L = !!(0, h.getRequestMeta)(a, "minimalMode"),
-        M = "/_global-error/page";
+        M = "/page";
       M = M.replace(/\/index$/, "") || "/";
       let N = await J.prepare(a, b, { srcPage: M, multiZoneDraftMode: !1 });
       if (!N)
@@ -724,8 +742,8 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         );
       }
     }
-    (a.s(["__next_app__", 0, I, "handler", () => K, "routeModule", 0, J], 92150),
-      a.i(92150),
+    (a.s(["__next_app__", 0, I, "handler", () => K, "routeModule", 0, J], 98549),
+      a.i(98549),
       a.s(
         [
           "ClientPageRoot",
@@ -805,9 +823,9 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           "workUnitAsyncStorage",
           () => C.workUnitAsyncStorage,
         ],
-        22340,
+        16929,
       ));
   },
 ];
 
-//# sourceMappingURL=44e9a_next_dist_0cf87d03._.js.map
+//# sourceMappingURL=_3886e295._.js.map

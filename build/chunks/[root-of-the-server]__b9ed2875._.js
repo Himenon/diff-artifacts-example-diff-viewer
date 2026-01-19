@@ -501,7 +501,7 @@ module.exports = [
       }
     };
   },
-  '[turbopack-node]/ipc/evaluate.ts/evaluate.js { INNER => "[turbopack-node]/transforms/postcss.ts { CONFIG => \\"[project]/postcss.config.mjs [postcss] (ecmascript)\\" } [postcss] (ecmascript)", RUNTIME => "[turbopack-node]/ipc/evaluate.ts [postcss] (ecmascript)" } [postcss] (ecmascript)',
+  '[turbopack-node]/ipc/evaluate.ts/evaluate.js { INNER => "[turbopack-node]/transforms/postcss.ts { CONFIG => \\"[project]/apps/nextjs16-project/postcss.config.mjs [postcss] (ecmascript)\\" } [postcss] (ecmascript)", RUNTIME => "[turbopack-node]/ipc/evaluate.ts [postcss] (ecmascript)" } [postcss] (ecmascript)',
   (__turbopack_context__) => {
     "use strict";
 
@@ -513,10 +513,10 @@ module.exports = [
       "run"
     ])(() =>
       __turbopack_context__.A(
-        '[turbopack-node]/transforms/postcss.ts { CONFIG => "[project]/postcss.config.mjs [postcss] (ecmascript)" } [postcss] (ecmascript, async loader)',
+        '[turbopack-node]/transforms/postcss.ts { CONFIG => "[project]/apps/nextjs16-project/postcss.config.mjs [postcss] (ecmascript)" } [postcss] (ecmascript, async loader)',
       ),
     );
   },
 ];
 
-//# sourceMappingURL=%5Broot-of-the-server%5D__974941ed._.js.map
+//# sourceMappingURL=%5Broot-of-the-server%5D__b9ed2875._.js.map

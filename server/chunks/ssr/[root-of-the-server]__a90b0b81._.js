@@ -9,9 +9,9 @@ module.exports = [
   (a) => {
     a.n(a.i(80114));
   },
-  70864,
+  2660,
   (a) => {
-    a.n(a.i(33290));
+    a.n(a.i(81264));
   },
   7120,
   (a) => {
@@ -51,4 +51,4 @@ module.exports = [
   },
 ];
 
-//# sourceMappingURL=%5Broot-of-the-server%5D__c3bc0e77._.js.map
+//# sourceMappingURL=%5Broot-of-the-server%5D__a90b0b81._.js.map

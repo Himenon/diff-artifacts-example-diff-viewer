@@ -263,20 +263,24 @@ globalThis.__RSC_MANIFEST["/page"] = {
   },
   edgeRscModuleMapping: {},
   entryCSSFiles: {
-    "[project]/app/favicon.ico": [],
+    "[project]/apps/nextjs16-project/app/favicon.ico": [],
     "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error":
       [],
-    "[project]/app/layout": [{ path: "static/chunks/d4e4af2774be79cf.css", inlined: false }],
-    "[project]/app/page": [{ path: "static/chunks/d4e4af2774be79cf.css", inlined: false }],
+    "[project]/apps/nextjs16-project/app/layout": [
+      { path: "static/chunks/f1195dc2135dd704.css", inlined: false },
+    ],
+    "[project]/apps/nextjs16-project/app/page": [
+      { path: "static/chunks/f1195dc2135dd704.css", inlined: false },
+    ],
   },
   entryJSFiles: {
-    "[project]/app/favicon.ico": [
+    "[project]/apps/nextjs16-project/app/favicon.ico": [
       "static/chunks/0753f09c302e9460.js",
       "static/chunks/f2e3cd9afc1f1cab.js",
     ],
     "[project]/node_modules/.pnpm/next@16.1.2_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/client/components/builtin/global-error":
       [],
-    "[project]/app/layout": [],
-    "[project]/app/page": ["static/chunks/5d7643032a3e97b0.js"],
+    "[project]/apps/nextjs16-project/app/layout": [],
+    "[project]/apps/nextjs16-project/app/page": ["static/chunks/5d7643032a3e97b0.js"],
   },
 };
