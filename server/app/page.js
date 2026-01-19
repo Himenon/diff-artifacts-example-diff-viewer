@@ -1,0 +1,16 @@
+var R = require("../chunks/ssr/[turbopack]_runtime.js")("server/app/page.js");
+R.c("server/chunks/ssr/[root-of-the-server]__e9993495._.js");
+R.c("server/chunks/ssr/_2c563907._.js");
+R.c("server/chunks/ssr/_3886e295._.js");
+R.c("server/chunks/ssr/[root-of-the-server]__636f5205._.js");
+R.c("server/chunks/ssr/[root-of-the-server]__21dfbadd._.js");
+R.c("server/chunks/ssr/44e9a_next_dist_69319bf3._.js");
+R.c("server/chunks/ssr/apps_nextjs16-project_app_c48dc9be._.js");
+R.c("server/chunks/ssr/44e9a_next_dist_client_components_builtin_global-error_304df811.js");
+R.c("server/chunks/ssr/[root-of-the-server]__566d5da7._.js");
+R.c("server/chunks/ssr/44e9a_next_dist_client_components_41a0ed54._.js");
+R.c("server/chunks/ssr/44e9a_next_dist_client_components_builtin_forbidden_26b140d2.js");
+R.c("server/chunks/ssr/44e9a_next_dist_client_components_builtin_unauthorized_e8c4b71a.js");
+R.c("server/chunks/ssr/apps_nextjs16-project__next-internal_server_app_page_actions_7fe1fc8c.js");
+R.m(16929);
+module.exports = R.m(16929).exports;
