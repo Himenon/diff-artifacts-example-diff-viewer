@@ -920,7 +920,7 @@
                           ".",
                         ],
                       }),
-                      n.jsx("li", { children: "Save and see your changes instantly." }),
+                      n.jsx("li", { children: "Save and see your changes instantly!" }),
                     ],
                   }),
                   (0, n.jsxs)("div", {

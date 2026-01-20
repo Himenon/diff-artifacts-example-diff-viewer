@@ -510,7 +510,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
                 (0, b.jsx)("h1", {
                   className:
                     "max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50",
-                  children: "To get started, edit the page.tsx file.",
+                  children: "To get started, edit the page.tsx file!",
                 }),
                 (0, b.jsxs)("p", {
                   className: "max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400",
