@@ -74,7 +74,7 @@
       numHashes: null,
       bitArray: [],
     },
-    "/_error": ["static/chunks/pages/_error-62086d19629dd4c6.js"],
+    "/_error": ["static/chunks/pages/_error-f262965474c1eab0.js"],
     sortedPages: ["/_app", "/_error"],
   };
 })(1, 0, 1e-4)),
