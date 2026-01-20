@@ -52,7 +52,7 @@
                       }),
                       (0, d.jsx)("li", {
                         className: "tracking-[-.01em]",
-                        children: "Save and see your changes instantly.",
+                        children: "Save and see your changes instantly!",
                       }),
                     ],
                   }),
