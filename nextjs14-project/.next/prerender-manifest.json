@@ -1,6 +1,15 @@
 {
   "version": 4,
   "routes": {
+    "/": {
+      "experimentalBypassFor": [
+        { "type": "header", "key": "Next-Action" },
+        { "type": "header", "key": "content-type", "value": "multipart/form-data;.*" }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/",
+      "dataRoute": "/index.rsc"
+    },
     "/favicon.ico": {
       "initialHeaders": {
         "cache-control": "public, max-age=0, must-revalidate",
@@ -14,22 +23,13 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/favicon.ico",
       "dataRoute": null
-    },
-    "/": {
-      "experimentalBypassFor": [
-        { "type": "header", "key": "Next-Action" },
-        { "type": "header", "key": "content-type", "value": "multipart/form-data;.*" }
-      ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/",
-      "dataRoute": "/index.rsc"
     }
   },
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "274cd503f1c6be3c2285c679974f6c4e",
-    "previewModeSigningKey": "9d51e03cb31a5fb738721f486f6ad4012bd1c1ea2211d4ae5e3d4f9cb48e7afa",
-    "previewModeEncryptionKey": "1a035a246ca13f5a7d54505ea447bee65fd61f34edf4c8b7f267dabfe4e81173"
+    "previewModeId": "568a0313a4f5aa2824273546538ae690",
+    "previewModeSigningKey": "ac489f61e8c2b33f7543e9bd76ef01fc687a05b3511e3526892db28f65ea7926",
+    "previewModeEncryptionKey": "e0f9079a30d52c8b4dc368e8959556857605d451c5bc77927e2a9ffa5bc2484d"
   }
 }
