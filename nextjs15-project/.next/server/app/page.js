@@ -3,538 +3,14 @@
   ((a.id = 974),
     (a.ids = [974]),
     (a.modules = {
-      55: (a, b, c) => {
-        "use strict";
-        a.exports = c(5745).vendored.contexts.ImageConfigContext;
-      },
       261: (a) => {
         "use strict";
         a.exports = require("next/dist/shared/lib/router/utils/app-paths");
       },
-      347: (a, b, c) => {
-        "use strict";
-        (c.r(b), c.d(b, { default: () => g }));
-        var d = c(1645),
-          e = c(8667),
-          f = c.n(e);
-        function g() {
-          return (0, d.jsxs)("div", {
-            className:
-              "font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20",
-            children: [
-              (0, d.jsxs)("main", {
-                className: "flex flex-col gap-[32px] row-start-2 items-center sm:items-start",
-                children: [
-                  (0, d.jsx)(f(), {
-                    className: "dark:invert",
-                    src: "/next.svg",
-                    alt: "Next.js logo",
-                    width: 180,
-                    height: 38,
-                    priority: !0,
-                  }),
-                  (0, d.jsxs)("ol", {
-                    className:
-                      "font-mono list-inside list-decimal text-sm/6 text-center sm:text-left",
-                    children: [
-                      (0, d.jsxs)("li", {
-                        className: "mb-2 tracking-[-.01em]",
-                        children: [
-                          "Get started by editing",
-                          " ",
-                          (0, d.jsx)("code", {
-                            className:
-                              "bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded",
-                            children: "src/app/page.tsx",
-                          }),
-                          ".",
-                        ],
-                      }),
-                      (0, d.jsx)("li", {
-                        className: "tracking-[-.01em]",
-                        children: "Save and see your changes instantly.",
-                      }),
-                    ],
-                  }),
-                  (0, d.jsxs)("div", {
-                    className: "flex gap-4 items-center flex-col sm:flex-row",
-                    children: [
-                      (0, d.jsxs)("a", {
-                        className:
-                          "rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto",
-                        href: "https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        children: [
-                          (0, d.jsx)(f(), {
-                            className: "dark:invert",
-                            src: "/vercel.svg",
-                            alt: "Vercel logomark",
-                            width: 20,
-                            height: 20,
-                          }),
-                          "Deploy now",
-                        ],
-                      }),
-                      (0, d.jsx)("a", {
-                        className:
-                          "rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]",
-                        href: "https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        children: "Read our docs",
-                      }),
-                    ],
-                  }),
-                ],
-              }),
-              (0, d.jsxs)("footer", {
-                className: "row-start-3 flex gap-[24px] flex-wrap items-center justify-center",
-                children: [
-                  (0, d.jsxs)("a", {
-                    className: "flex items-center gap-2 hover:underline hover:underline-offset-4",
-                    href: "https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    children: [
-                      (0, d.jsx)(f(), {
-                        "aria-hidden": !0,
-                        src: "/file.svg",
-                        alt: "File icon",
-                        width: 16,
-                        height: 16,
-                      }),
-                      "Learn",
-                    ],
-                  }),
-                  (0, d.jsxs)("a", {
-                    className: "flex items-center gap-2 hover:underline hover:underline-offset-4",
-                    href: "https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    children: [
-                      (0, d.jsx)(f(), {
-                        "aria-hidden": !0,
-                        src: "/window.svg",
-                        alt: "Window icon",
-                        width: 16,
-                        height: 16,
-                      }),
-                      "Examples",
-                    ],
-                  }),
-                  (0, d.jsxs)("a", {
-                    className: "flex items-center gap-2 hover:underline hover:underline-offset-4",
-                    href: "https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    children: [
-                      (0, d.jsx)(f(), {
-                        "aria-hidden": !0,
-                        src: "/globe.svg",
-                        alt: "Globe icon",
-                        width: 16,
-                        height: 16,
-                      }),
-                      "Go to nextjs.org →",
-                    ],
-                  }),
-                ],
-              }),
-            ],
-          });
-        }
+      637: (a, b, c) => {
+        Promise.resolve().then(c.t.bind(c, 6127, 23));
       },
-      587: (a, b, c) => {
-        let { createProxy: d } = c(7132);
-        a.exports = d(
-          "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.10_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/image-component.js",
-        );
-      },
-      593: (a, b, c) => {
-        "use strict";
-        a.exports = c(5745).vendored.contexts.HeadManagerContext;
-      },
-      768: (a, b) => {
-        "use strict";
-        function c(a) {
-          let {
-              widthInt: b,
-              heightInt: c,
-              blurWidth: d,
-              blurHeight: e,
-              blurDataURL: f,
-              objectFit: g,
-            } = a,
-            h = d ? 40 * d : b,
-            i = e ? 40 * e : c,
-            j = h && i ? "viewBox='0 0 " + h + " " + i + "'" : "";
-          return (
-            "%3Csvg xmlns='http://www.w3.org/2000/svg' " +
-            j +
-            "%3E%3Cfilter id='b' color-interpolation-filters='sRGB'%3E%3CfeGaussianBlur stdDeviation='20'/%3E%3CfeColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 100 -1' result='s'/%3E%3CfeFlood x='0' y='0' width='100%25' height='100%25'/%3E%3CfeComposite operator='out' in='s'/%3E%3CfeComposite in2='SourceGraphic'/%3E%3CfeGaussianBlur stdDeviation='20'/%3E%3C/filter%3E%3Cimage width='100%25' height='100%25' x='0' y='0' preserveAspectRatio='" +
-            (j
-              ? "none"
-              : "contain" === g
-                ? "xMidYMid"
-                : "cover" === g
-                  ? "xMidYMid slice"
-                  : "none") +
-            "' style='filter: url(%23b);' href='" +
-            f +
-            "'/%3E%3C/svg%3E"
-          );
-        }
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "getImageBlurSvg", {
-            enumerable: !0,
-            get: function () {
-              return c;
-            },
-          }));
-      },
-      816: () => {},
-      846: (a) => {
-        "use strict";
-        a.exports = require("next/dist/compiled/next-server/app-page.runtime.prod.js");
-      },
-      1025: (a) => {
-        "use strict";
-        a.exports = require("next/dist/server/app-render/dynamic-access-async-storage.external.js");
-      },
-      1040: (a, b, c) => {
-        "use strict";
-        (c.r(b), c.d(b, { default: () => e }));
-        var d = c(9378);
-        let e = async (a) => [
-          {
-            type: "image/x-icon",
-            sizes: "16x16",
-            url: (0, d.fillMetadataSegment)(".", await a.params, "favicon.ico") + "",
-          },
-        ];
-      },
-      1358: (a, b) => {
-        "use strict";
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          !(function (a, b) {
-            for (var c in b) Object.defineProperty(a, c, { enumerable: !0, get: b[c] });
-          })(b, {
-            VALID_LOADERS: function () {
-              return c;
-            },
-            imageConfigDefault: function () {
-              return d;
-            },
-          }));
-        let c = ["default", "imgix", "cloudinary", "akamai", "custom"],
-          d = {
-            deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
-            imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-            path: "/_next/image",
-            loader: "default",
-            loaderFile: "",
-            domains: [],
-            disableStaticImages: !1,
-            minimumCacheTTL: 60,
-            formats: ["image/webp"],
-            dangerouslyAllowSVG: !1,
-            contentSecurityPolicy: "script-src 'none'; frame-src 'none'; sandbox;",
-            contentDispositionType: "attachment",
-            localPatterns: void 0,
-            remotePatterns: [],
-            qualities: void 0,
-            unoptimized: !1,
-          };
-      },
-      1475: (a, b) => {
-        "use strict";
-        function c(a) {
-          var b;
-          let { config: c, src: d, width: e, quality: f } = a,
-            g =
-              f ||
-              (null == (b = c.qualities)
-                ? void 0
-                : b.reduce((a, b) => (Math.abs(b - 75) < Math.abs(a - 75) ? b : a))) ||
-              75;
-          return (
-            c.path +
-            "?url=" +
-            encodeURIComponent(d) +
-            "&w=" +
-            e +
-            "&q=" +
-            g +
-            (d.startsWith("/_next/static/media/"), "")
-          );
-        }
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "default", {
-            enumerable: !0,
-            get: function () {
-              return d;
-            },
-          }),
-          (c.__next_img_default = !0));
-        let d = c;
-      },
-      2028: (a, b) => {
-        "use strict";
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          !(function (a, b) {
-            for (var c in b) Object.defineProperty(a, c, { enumerable: !0, get: b[c] });
-          })(b, {
-            VALID_LOADERS: function () {
-              return c;
-            },
-            imageConfigDefault: function () {
-              return d;
-            },
-          }));
-        let c = ["default", "imgix", "cloudinary", "akamai", "custom"],
-          d = {
-            deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
-            imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-            path: "/_next/image",
-            loader: "default",
-            loaderFile: "",
-            domains: [],
-            disableStaticImages: !1,
-            minimumCacheTTL: 60,
-            formats: ["image/webp"],
-            dangerouslyAllowSVG: !1,
-            contentSecurityPolicy: "script-src 'none'; frame-src 'none'; sandbox;",
-            contentDispositionType: "attachment",
-            localPatterns: void 0,
-            remotePatterns: [],
-            qualities: void 0,
-            unoptimized: !1,
-          };
-      },
-      2410: (a, b, c) => {
-        Promise.resolve().then(c.t.bind(c, 2957, 23));
-      },
-      2957: (a, b, c) => {
-        "use strict";
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "Image", {
-            enumerable: !0,
-            get: function () {
-              return u;
-            },
-          }));
-        let d = c(4198),
-          e = c(2097),
-          f = c(2375),
-          g = e._(c(1442)),
-          h = d._(c(3847)),
-          i = d._(c(6904)),
-          j = c(4305),
-          k = c(2028),
-          l = c(55);
-        c(8284);
-        let m = c(8868),
-          n = d._(c(6117)),
-          o = c(9302),
-          p = {
-            deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
-            imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-            path: "/_next/image",
-            loader: "default",
-            dangerouslyAllowSVG: !1,
-            unoptimized: !1,
-          };
-        function q(a, b, c, d, e, f, g) {
-          let h = null == a ? void 0 : a.src;
-          a &&
-            a["data-loaded-src"] !== h &&
-            ((a["data-loaded-src"] = h),
-            ("decode" in a ? a.decode() : Promise.resolve())
-              .catch(() => {})
-              .then(() => {
-                if (a.parentElement && a.isConnected) {
-                  if (("empty" !== b && e(!0), null == c ? void 0 : c.current)) {
-                    let b = new Event("load");
-                    Object.defineProperty(b, "target", { writable: !1, value: a });
-                    let d = !1,
-                      e = !1;
-                    c.current({
-                      ...b,
-                      nativeEvent: b,
-                      currentTarget: a,
-                      target: a,
-                      isDefaultPrevented: () => d,
-                      isPropagationStopped: () => e,
-                      persist: () => {},
-                      preventDefault: () => {
-                        ((d = !0), b.preventDefault());
-                      },
-                      stopPropagation: () => {
-                        ((e = !0), b.stopPropagation());
-                      },
-                    });
-                  }
-                  (null == d ? void 0 : d.current) && d.current(a);
-                }
-              }));
-        }
-        function r(a) {
-          return g.use ? { fetchPriority: a } : { fetchpriority: a };
-        }
-        globalThis.__NEXT_IMAGE_IMPORTED = !0;
-        let s = (0, g.forwardRef)((a, b) => {
-          let {
-              src: c,
-              srcSet: d,
-              sizes: e,
-              height: h,
-              width: i,
-              decoding: j,
-              className: k,
-              style: l,
-              fetchPriority: m,
-              placeholder: n,
-              loading: p,
-              unoptimized: s,
-              fill: t,
-              onLoadRef: u,
-              onLoadingCompleteRef: v,
-              setBlurComplete: w,
-              setShowAltText: x,
-              sizesInput: y,
-              onLoad: z,
-              onError: A,
-              ...B
-            } = a,
-            C = (0, g.useCallback)(
-              (a) => {
-                a && (A && (a.src = a.src), a.complete && q(a, n, u, v, w, s, y));
-              },
-              [c, n, u, v, w, A, s, y],
-            ),
-            D = (0, o.useMergedRef)(b, C);
-          return (0, f.jsx)("img", {
-            ...B,
-            ...r(m),
-            loading: p,
-            width: i,
-            height: h,
-            decoding: j,
-            "data-nimg": t ? "fill" : "1",
-            className: k,
-            style: l,
-            sizes: e,
-            srcSet: d,
-            src: c,
-            ref: D,
-            onLoad: (a) => {
-              q(a.currentTarget, n, u, v, w, s, y);
-            },
-            onError: (a) => {
-              (x(!0), "empty" !== n && w(!0), A && A(a));
-            },
-          });
-        });
-        function t(a) {
-          let { isAppRouter: b, imgAttributes: c } = a,
-            d = {
-              as: "image",
-              imageSrcSet: c.srcSet,
-              imageSizes: c.sizes,
-              crossOrigin: c.crossOrigin,
-              referrerPolicy: c.referrerPolicy,
-              ...r(c.fetchPriority),
-            };
-          return b && h.default.preload
-            ? (h.default.preload(c.src, d), null)
-            : (0, f.jsx)(i.default, {
-                children: (0, f.jsx)(
-                  "link",
-                  { rel: "preload", href: c.srcSet ? void 0 : c.src, ...d },
-                  "__nimg-" + c.src + c.srcSet + c.sizes,
-                ),
-              });
-        }
-        let u = (0, g.forwardRef)((a, b) => {
-          let c = (0, g.useContext)(m.RouterContext),
-            d = (0, g.useContext)(l.ImageConfigContext),
-            e = (0, g.useMemo)(() => {
-              var a;
-              let b = p || d || k.imageConfigDefault,
-                c = [...b.deviceSizes, ...b.imageSizes].sort((a, b) => a - b),
-                e = b.deviceSizes.sort((a, b) => a - b),
-                f = null == (a = b.qualities) ? void 0 : a.sort((a, b) => a - b);
-              return { ...b, allSizes: c, deviceSizes: e, qualities: f };
-            }, [d]),
-            { onLoad: h, onLoadingComplete: i } = a,
-            o = (0, g.useRef)(h);
-          (0, g.useEffect)(() => {
-            o.current = h;
-          }, [h]);
-          let q = (0, g.useRef)(i);
-          (0, g.useEffect)(() => {
-            q.current = i;
-          }, [i]);
-          let [r, u] = (0, g.useState)(!1),
-            [v, w] = (0, g.useState)(!1),
-            { props: x, meta: y } = (0, j.getImgProps)(a, {
-              defaultLoader: n.default,
-              imgConf: e,
-              blurComplete: r,
-              showAltText: v,
-            });
-          return (0, f.jsxs)(f.Fragment, {
-            children: [
-              (0, f.jsx)(s, {
-                ...x,
-                unoptimized: y.unoptimized,
-                placeholder: y.placeholder,
-                fill: y.fill,
-                onLoadRef: o,
-                onLoadingCompleteRef: q,
-                setBlurComplete: u,
-                setShowAltText: w,
-                sizesInput: a.sizes,
-                ref: b,
-              }),
-              y.priority ? (0, f.jsx)(t, { isAppRouter: !c, imgAttributes: x }) : null,
-            ],
-          });
-        });
-        ("function" == typeof b.default || ("object" == typeof b.default && null !== b.default)) &&
-          void 0 === b.default.__esModule &&
-          (Object.defineProperty(b.default, "__esModule", { value: !0 }),
-          Object.assign(b.default, b),
-          (a.exports = b.default));
-      },
-      3033: (a) => {
-        "use strict";
-        a.exports = require("next/dist/server/app-render/work-unit-async-storage.external.js");
-      },
-      3037: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 2173, 23)),
-          Promise.resolve().then(c.t.bind(c, 8436, 23)),
-          Promise.resolve().then(c.t.bind(c, 34, 23)),
-          Promise.resolve().then(c.t.bind(c, 269, 23)),
-          Promise.resolve().then(c.t.bind(c, 5753, 23)),
-          Promise.resolve().then(c.t.bind(c, 7041, 23)),
-          Promise.resolve().then(c.t.bind(c, 4409, 23)),
-          Promise.resolve().then(c.t.bind(c, 4451, 23)),
-          Promise.resolve().then(c.t.bind(c, 6249, 23)));
-      },
-      3082: (a, b) => {
-        "use strict";
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "warnOnce", {
-            enumerable: !0,
-            get: function () {
-              return c;
-            },
-          }));
-        let c = (a) => {};
-      },
-      3249: (a, b, c) => {
+      647: (a, b, c) => {
         "use strict";
         (c.r(b),
           c.d(b, {
@@ -545,34 +21,34 @@
             routeModule: () => J,
             tree: () => G,
           }));
-        var d = c(3807),
-          e = c(656),
-          f = c(2220),
-          g = c(1857),
-          h = c(3703),
-          i = c(7103),
-          j = c(7910),
-          k = c(6019),
-          l = c(6641),
-          m = c(1957),
-          n = c(7298),
-          o = c(8892),
-          p = c(8109),
+        var d = c(6205),
+          e = c(682),
+          f = c(10),
+          g = c(1851),
+          h = c(5721),
+          i = c(5241),
+          j = c(6432),
+          k = c(3937),
+          l = c(9859),
+          m = c(23),
+          n = c(2560),
+          o = c(4134),
+          p = c(6107),
           q = c(261),
-          r = c(9076),
-          s = c(7793),
+          r = c(8290),
+          s = c(6447),
           t = c(6713),
-          u = c(1789),
-          v = c(2390),
-          w = c(2714),
-          x = c(5191),
-          y = c(4665),
-          z = c(8051),
+          u = c(8787),
+          v = c(1312),
+          w = c(5332),
+          x = c(2525),
+          y = c(6763),
+          z = c(8345),
           A = c(6439),
-          B = c(2173),
+          B = c(8327),
           C = c.n(B),
-          D = c(8805),
-          E = c(1452),
+          D = c(8707),
+          E = c(5538),
           F = {};
         for (let a in D)
           0 >
@@ -595,12 +71,12 @@
                   {},
                   {
                     page: [
-                      () => Promise.resolve().then(c.bind(c, 347)),
+                      () => Promise.resolve().then(c.bind(c, 8068)),
                       "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/page.tsx",
                     ],
                     metadata: {
                       icon: [
-                        async (a) => (await Promise.resolve().then(c.bind(c, 1040))).default(a),
+                        async (a) => (await Promise.resolve().then(c.bind(c, 1518))).default(a),
                       ],
                       apple: [],
                       openGraph: [],
@@ -612,27 +88,27 @@
               },
               {
                 layout: [
-                  () => Promise.resolve().then(c.bind(c, 5983)),
+                  () => Promise.resolve().then(c.bind(c, 8452)),
                   "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/layout.tsx",
                 ],
                 "global-error": [
-                  () => Promise.resolve().then(c.t.bind(c, 2173, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 8327, 23)),
                   "next/dist/client/components/builtin/global-error.js",
                 ],
                 "not-found": [
-                  () => Promise.resolve().then(c.t.bind(c, 8761, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 2455, 23)),
                   "next/dist/client/components/builtin/not-found.js",
                 ],
                 forbidden: [
-                  () => Promise.resolve().then(c.t.bind(c, 804, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 7634, 23)),
                   "next/dist/client/components/builtin/forbidden.js",
                 ],
                 unauthorized: [
-                  () => Promise.resolve().then(c.t.bind(c, 919, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 6381, 23)),
                   "next/dist/client/components/builtin/unauthorized.js",
                 ],
                 metadata: {
-                  icon: [async (a) => (await Promise.resolve().then(c.bind(c, 1040))).default(a)],
+                  icon: [async (a) => (await Promise.resolve().then(c.bind(c, 1518))).default(a)],
                   apple: [],
                   openGraph: [],
                   twitter: [],
@@ -1211,346 +687,15 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           }
         }
       },
-      3295: (a) => {
+      846: (a) => {
         "use strict";
-        a.exports = require("next/dist/server/app-render/after-task-async-storage.external.js");
+        a.exports = require("next/dist/compiled/next-server/app-page.runtime.prod.js");
       },
-      3873: (a) => {
+      1025: (a) => {
         "use strict";
-        a.exports = require("path");
+        a.exports = require("next/dist/server/app-render/dynamic-access-async-storage.external.js");
       },
-      4305: (a, b, c) => {
-        "use strict";
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "getImgProps", {
-            enumerable: !0,
-            get: function () {
-              return i;
-            },
-          }),
-          c(8284));
-        let d = c(768),
-          e = c(2028),
-          f = ["-moz-initial", "fill", "none", "scale-down", void 0];
-        function g(a) {
-          return void 0 !== a.default;
-        }
-        function h(a) {
-          return void 0 === a
-            ? a
-            : "number" == typeof a
-              ? Number.isFinite(a)
-                ? a
-                : NaN
-              : "string" == typeof a && /^[0-9]+$/.test(a)
-                ? parseInt(a, 10)
-                : NaN;
-        }
-        function i(a, b) {
-          var c, i;
-          let j,
-            k,
-            l,
-            {
-              src: m,
-              sizes: n,
-              unoptimized: o = !1,
-              priority: p = !1,
-              loading: q,
-              className: r,
-              quality: s,
-              width: t,
-              height: u,
-              fill: v = !1,
-              style: w,
-              overrideSrc: x,
-              onLoad: y,
-              onLoadingComplete: z,
-              placeholder: A = "empty",
-              blurDataURL: B,
-              fetchPriority: C,
-              decoding: D = "async",
-              layout: E,
-              objectFit: F,
-              objectPosition: G,
-              lazyBoundary: H,
-              lazyRoot: I,
-              ...J
-            } = a,
-            { imgConf: K, showAltText: L, blurComplete: M, defaultLoader: N } = b,
-            O = K || e.imageConfigDefault;
-          if ("allSizes" in O) j = O;
-          else {
-            let a = [...O.deviceSizes, ...O.imageSizes].sort((a, b) => a - b),
-              b = O.deviceSizes.sort((a, b) => a - b),
-              d = null == (c = O.qualities) ? void 0 : c.sort((a, b) => a - b);
-            j = { ...O, allSizes: a, deviceSizes: b, qualities: d };
-          }
-          if (void 0 === N)
-            throw Object.defineProperty(
-              Error(
-                "images.loaderFile detected but the file is missing default export.\nRead more: https://nextjs.org/docs/messages/invalid-images-config",
-              ),
-              "__NEXT_ERROR_CODE",
-              { value: "E163", enumerable: !1, configurable: !0 },
-            );
-          let P = J.loader || N;
-          (delete J.loader, delete J.srcSet);
-          let Q = "__next_img_default" in P;
-          if (Q) {
-            if ("custom" === j.loader)
-              throw Object.defineProperty(
-                Error(
-                  'Image with src "' +
-                    m +
-                    '" is missing "loader" prop.\nRead more: https://nextjs.org/docs/messages/next-image-missing-loader',
-                ),
-                "__NEXT_ERROR_CODE",
-                { value: "E252", enumerable: !1, configurable: !0 },
-              );
-          } else {
-            let a = P;
-            P = (b) => {
-              let { config: c, ...d } = b;
-              return a(d);
-            };
-          }
-          if (E) {
-            "fill" === E && (v = !0);
-            let a = {
-              intrinsic: { maxWidth: "100%", height: "auto" },
-              responsive: { width: "100%", height: "auto" },
-            }[E];
-            a && (w = { ...w, ...a });
-            let b = { responsive: "100vw", fill: "100vw" }[E];
-            b && !n && (n = b);
-          }
-          let R = "",
-            S = h(t),
-            T = h(u);
-          if ((i = m) && "object" == typeof i && (g(i) || void 0 !== i.src)) {
-            let a = g(m) ? m.default : m;
-            if (!a.src)
-              throw Object.defineProperty(
-                Error(
-                  "An object should only be passed to the image component src parameter if it comes from a static image import. It must include src. Received " +
-                    JSON.stringify(a),
-                ),
-                "__NEXT_ERROR_CODE",
-                { value: "E460", enumerable: !1, configurable: !0 },
-              );
-            if (!a.height || !a.width)
-              throw Object.defineProperty(
-                Error(
-                  "An object should only be passed to the image component src parameter if it comes from a static image import. It must include height and width. Received " +
-                    JSON.stringify(a),
-                ),
-                "__NEXT_ERROR_CODE",
-                { value: "E48", enumerable: !1, configurable: !0 },
-              );
-            if (((k = a.blurWidth), (l = a.blurHeight), (B = B || a.blurDataURL), (R = a.src), !v))
-              if (S || T) {
-                if (S && !T) {
-                  let b = S / a.width;
-                  T = Math.round(a.height * b);
-                } else if (!S && T) {
-                  let b = T / a.height;
-                  S = Math.round(a.width * b);
-                }
-              } else ((S = a.width), (T = a.height));
-          }
-          let U = !p && ("lazy" === q || void 0 === q);
-          ((!(m = "string" == typeof m ? m : R) ||
-            m.startsWith("data:") ||
-            m.startsWith("blob:")) &&
-            ((o = !0), (U = !1)),
-            j.unoptimized && (o = !0),
-            Q && !j.dangerouslyAllowSVG && m.split("?", 1)[0].endsWith(".svg") && (o = !0));
-          let V = h(s),
-            W = Object.assign(
-              v
-                ? {
-                    position: "absolute",
-                    height: "100%",
-                    width: "100%",
-                    left: 0,
-                    top: 0,
-                    right: 0,
-                    bottom: 0,
-                    objectFit: F,
-                    objectPosition: G,
-                  }
-                : {},
-              L ? {} : { color: "transparent" },
-              w,
-            ),
-            X =
-              M || "empty" === A
-                ? null
-                : "blur" === A
-                  ? 'url("data:image/svg+xml;charset=utf-8,' +
-                    (0, d.getImageBlurSvg)({
-                      widthInt: S,
-                      heightInt: T,
-                      blurWidth: k,
-                      blurHeight: l,
-                      blurDataURL: B || "",
-                      objectFit: W.objectFit,
-                    }) +
-                    '")'
-                  : 'url("' + A + '")',
-            Y = f.includes(W.objectFit)
-              ? "fill" === W.objectFit
-                ? "100% 100%"
-                : "cover"
-              : W.objectFit,
-            Z = X
-              ? {
-                  backgroundSize: Y,
-                  backgroundPosition: W.objectPosition || "50% 50%",
-                  backgroundRepeat: "no-repeat",
-                  backgroundImage: X,
-                }
-              : {},
-            $ = (function (a) {
-              let {
-                config: b,
-                src: c,
-                unoptimized: d,
-                width: e,
-                quality: f,
-                sizes: g,
-                loader: h,
-              } = a;
-              if (d) return { src: c, srcSet: void 0, sizes: void 0 };
-              let { widths: i, kind: j } = (function (a, b, c) {
-                  let { deviceSizes: d, allSizes: e } = a;
-                  if (c) {
-                    let a = /(^|\s)(1?\d?\d)vw/g,
-                      b = [];
-                    for (let d; (d = a.exec(c)); ) b.push(parseInt(d[2]));
-                    if (b.length) {
-                      let a = 0.01 * Math.min(...b);
-                      return { widths: e.filter((b) => b >= d[0] * a), kind: "w" };
-                    }
-                    return { widths: e, kind: "w" };
-                  }
-                  return "number" != typeof b
-                    ? { widths: d, kind: "w" }
-                    : {
-                        widths: [
-                          ...new Set(
-                            [b, 2 * b].map((a) => e.find((b) => b >= a) || e[e.length - 1]),
-                          ),
-                        ],
-                        kind: "x",
-                      };
-                })(b, e, g),
-                k = i.length - 1;
-              return {
-                sizes: g || "w" !== j ? g : "100vw",
-                srcSet: i
-                  .map(
-                    (a, d) =>
-                      h({ config: b, src: c, quality: f, width: a }) +
-                      " " +
-                      ("w" === j ? a : d + 1) +
-                      j,
-                  )
-                  .join(", "),
-                src: h({ config: b, src: c, quality: f, width: i[k] }),
-              };
-            })({ config: j, src: m, unoptimized: o, width: S, quality: V, sizes: n, loader: P });
-          return {
-            props: {
-              ...J,
-              loading: U ? "lazy" : q,
-              fetchPriority: C,
-              width: S,
-              height: T,
-              decoding: D,
-              className: r,
-              style: { ...W, ...Z },
-              sizes: $.sizes,
-              srcSet: $.srcSet,
-              src: x || $.src,
-            },
-            meta: { unoptimized: o, priority: p, placeholder: A, fill: v },
-          };
-        }
-      },
-      5983: (a, b, c) => {
-        "use strict";
-        (c.r(b), c.d(b, { default: () => j, metadata: () => i }));
-        var d = c(1645),
-          e = c(146),
-          f = c.n(e),
-          g = c(1140),
-          h = c.n(g);
-        c(6231);
-        let i = { title: "Create Next App", description: "Generated by create next app" };
-        function j({ children: a }) {
-          return (0, d.jsx)("html", {
-            lang: "en",
-            children: (0, d.jsx)("body", {
-              className: `${f().variable} ${h().variable} antialiased`,
-              children: a,
-            }),
-          });
-        }
-      },
-      6117: (a, b) => {
-        "use strict";
-        function c(a) {
-          var b;
-          let { config: c, src: d, width: e, quality: f } = a,
-            g =
-              f ||
-              (null == (b = c.qualities)
-                ? void 0
-                : b.reduce((a, b) => (Math.abs(b - 75) < Math.abs(a - 75) ? b : a))) ||
-              75;
-          return (
-            c.path +
-            "?url=" +
-            encodeURIComponent(d) +
-            "&w=" +
-            e +
-            "&q=" +
-            g +
-            (d.startsWith("/_next/static/media/"), "")
-          );
-        }
-        (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "default", {
-            enumerable: !0,
-            get: function () {
-              return d;
-            },
-          }),
-          (c.__next_img_default = !0));
-        let d = c;
-      },
-      6231: () => {},
-      6413: (a, b, c) => {
-        Promise.resolve().then(c.t.bind(c, 587, 23));
-      },
-      6439: (a) => {
-        "use strict";
-        a.exports = require("next/dist/shared/lib/no-fallback-error.external");
-      },
-      6713: (a) => {
-        "use strict";
-        a.exports = require("next/dist/shared/lib/router/utils/is-bot");
-      },
-      6776: (a, b, c) => {
-        "use strict";
-        function d(a) {
-          return a && a.__esModule ? a : { default: a };
-        }
-        (c.r(b), c.d(b, { _: () => d }));
-      },
-      6904: (a, b, c) => {
+      1070: (a, b, c) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
           !(function (a, b) {
@@ -1563,14 +708,14 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
               return l;
             },
           }));
-        let d = c(4198),
-          e = c(2097),
-          f = c(2375),
-          g = e._(c(1442)),
-          h = d._(c(8259)),
-          i = c(9959),
-          j = c(593),
-          k = c(6948);
+        let d = c(4158),
+          e = c(953),
+          f = c(1705),
+          g = e._(c(6860)),
+          h = d._(c(4149)),
+          i = c(8613),
+          j = c(7175),
+          k = c(2614);
         function l(a) {
           void 0 === a && (a = !1);
           let b = [(0, f.jsx)("meta", { charSet: "utf-8" }, "charset")];
@@ -1594,7 +739,7 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
                 )
               : a.concat(b);
         }
-        c(8284);
+        c(3398);
         let n = ["name", "httpEquiv", "charSet", "itemProp"];
         function o(a, b) {
           let { inAmpMode: c } = b;
@@ -1660,22 +805,62 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           Object.assign(b.default, b),
           (a.exports = b.default));
       },
-      6948: (a, b) => {
+      1518: (a, b, c) => {
         "use strict";
-        function c(a) {
-          let { ampFirst: b = !1, hybrid: c = !1, hasQuery: d = !1 } = void 0 === a ? {} : a;
-          return b || (c && d);
-        }
+        (c.r(b), c.d(b, { default: () => e }));
+        var d = c(688);
+        let e = async (a) => [
+          {
+            type: "image/x-icon",
+            sizes: "16x16",
+            url: (0, d.fillMetadataSegment)(".", await a.params, "favicon.ico") + "",
+          },
+        ];
+      },
+      1768: (a, b) => {
+        "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "isInAmpMode", {
+          Object.defineProperty(b, "warnOnce", {
             enumerable: !0,
             get: function () {
               return c;
             },
           }));
+        let c = (a) => {};
       },
-      7792: () => {},
-      8018: (a, b) => {
+      2201: (a, b) => {
+        "use strict";
+        function c(a) {
+          var b;
+          let { config: c, src: d, width: e, quality: f } = a,
+            g =
+              f ||
+              (null == (b = c.qualities)
+                ? void 0
+                : b.reduce((a, b) => (Math.abs(b - 75) < Math.abs(a - 75) ? b : a))) ||
+              75;
+          return (
+            c.path +
+            "?url=" +
+            encodeURIComponent(d) +
+            "&w=" +
+            e +
+            "&q=" +
+            g +
+            (d.startsWith("/_next/static/media/"), "")
+          );
+        }
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "default", {
+            enumerable: !0,
+            get: function () {
+              return d;
+            },
+          }),
+          (c.__next_img_default = !0));
+        let d = c;
+      },
+      2268: (a, b) => {
         "use strict";
         function c(a) {
           let {
@@ -1713,7 +898,169 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
             },
           }));
       },
-      8259: (a, b, c) => {
+      2408: (a, b, c) => {
+        "use strict";
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "useMergedRef", {
+            enumerable: !0,
+            get: function () {
+              return e;
+            },
+          }));
+        let d = c(6860);
+        function e(a, b) {
+          let c = (0, d.useRef)(null),
+            e = (0, d.useRef)(null);
+          return (0, d.useCallback)(
+            (d) => {
+              if (null === d) {
+                let a = c.current;
+                a && ((c.current = null), a());
+                let b = e.current;
+                b && ((e.current = null), b());
+              } else (a && (c.current = f(a, d)), b && (e.current = f(b, d)));
+            },
+            [a, b],
+          );
+        }
+        function f(a, b) {
+          if ("function" != typeof a)
+            return (
+              (a.current = b),
+              () => {
+                a.current = null;
+              }
+            );
+          {
+            let c = a(b);
+            return "function" == typeof c ? c : () => a(null);
+          }
+        }
+        ("function" == typeof b.default || ("object" == typeof b.default && null !== b.default)) &&
+          void 0 === b.default.__esModule &&
+          (Object.defineProperty(b.default, "__esModule", { value: !0 }),
+          Object.assign(b.default, b),
+          (a.exports = b.default));
+      },
+      2614: (a, b) => {
+        "use strict";
+        function c(a) {
+          let { ampFirst: b = !1, hybrid: c = !1, hasQuery: d = !1 } = void 0 === a ? {} : a;
+          return b || (c && d);
+        }
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "isInAmpMode", {
+            enumerable: !0,
+            get: function () {
+              return c;
+            },
+          }));
+      },
+      2798: (a, b) => {
+        "use strict";
+        function c(a) {
+          let {
+              widthInt: b,
+              heightInt: c,
+              blurWidth: d,
+              blurHeight: e,
+              blurDataURL: f,
+              objectFit: g,
+            } = a,
+            h = d ? 40 * d : b,
+            i = e ? 40 * e : c,
+            j = h && i ? "viewBox='0 0 " + h + " " + i + "'" : "";
+          return (
+            "%3Csvg xmlns='http://www.w3.org/2000/svg' " +
+            j +
+            "%3E%3Cfilter id='b' color-interpolation-filters='sRGB'%3E%3CfeGaussianBlur stdDeviation='20'/%3E%3CfeColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 100 -1' result='s'/%3E%3CfeFlood x='0' y='0' width='100%25' height='100%25'/%3E%3CfeComposite operator='out' in='s'/%3E%3CfeComposite in2='SourceGraphic'/%3E%3CfeGaussianBlur stdDeviation='20'/%3E%3C/filter%3E%3Cimage width='100%25' height='100%25' x='0' y='0' preserveAspectRatio='" +
+            (j
+              ? "none"
+              : "contain" === g
+                ? "xMidYMid"
+                : "cover" === g
+                  ? "xMidYMid slice"
+                  : "none") +
+            "' style='filter: url(%23b);' href='" +
+            f +
+            "'/%3E%3C/svg%3E"
+          );
+        }
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "getImageBlurSvg", {
+            enumerable: !0,
+            get: function () {
+              return c;
+            },
+          }));
+      },
+      2845: (a, b, c) => {
+        Promise.resolve().then(c.t.bind(c, 7185, 23));
+      },
+      3033: (a) => {
+        "use strict";
+        a.exports = require("next/dist/server/app-render/work-unit-async-storage.external.js");
+      },
+      3163: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 5281, 23)),
+          Promise.resolve().then(c.t.bind(c, 4872, 23)),
+          Promise.resolve().then(c.t.bind(c, 6761, 23)),
+          Promise.resolve().then(c.t.bind(c, 9657, 23)),
+          Promise.resolve().then(c.t.bind(c, 2317, 23)),
+          Promise.resolve().then(c.t.bind(c, 3541, 23)),
+          Promise.resolve().then(c.t.bind(c, 3389, 23)),
+          Promise.resolve().then(c.t.bind(c, 3127, 23)),
+          Promise.resolve().then(c.bind(c, 9781)));
+      },
+      3295: (a) => {
+        "use strict";
+        a.exports = require("next/dist/server/app-render/after-task-async-storage.external.js");
+      },
+      3602: (a, b) => {
+        "use strict";
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          !(function (a, b) {
+            for (var c in b) Object.defineProperty(a, c, { enumerable: !0, get: b[c] });
+          })(b, {
+            VALID_LOADERS: function () {
+              return c;
+            },
+            imageConfigDefault: function () {
+              return d;
+            },
+          }));
+        let c = ["default", "imgix", "cloudinary", "akamai", "custom"],
+          d = {
+            deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+            imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+            path: "/_next/image",
+            loader: "default",
+            loaderFile: "",
+            domains: [],
+            disableStaticImages: !1,
+            minimumCacheTTL: 60,
+            formats: ["image/webp"],
+            dangerouslyAllowSVG: !1,
+            contentSecurityPolicy: "script-src 'none'; frame-src 'none'; sandbox;",
+            contentDispositionType: "attachment",
+            localPatterns: void 0,
+            remotePatterns: [],
+            qualities: void 0,
+            unoptimized: !1,
+          };
+      },
+      3744: (a, b, c) => {
+        "use strict";
+        function d(a) {
+          return a && a.__esModule ? a : { default: a };
+        }
+        (c.r(b), c.d(b, { _: () => d }));
+      },
+      3873: (a) => {
+        "use strict";
+        a.exports = require("path");
+      },
+      4149: (a, b, c) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
           Object.defineProperty(b, "default", {
@@ -1722,7 +1069,7 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
               return f;
             },
           }));
-        let d = c(1442),
+        let d = c(6860),
           e = () => {};
         function f(a) {
           var b;
@@ -1758,11 +1105,7 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           );
         }
       },
-      8354: (a) => {
-        "use strict";
-        a.exports = require("util");
-      },
-      8667: (a, b, c) => {
+      4961: (a, b, c) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
           !(function (a, b) {
@@ -1775,10 +1118,10 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
               return h;
             },
           }));
-        let d = c(6776),
-          e = c(9587),
-          f = c(587),
-          g = d._(c(1475));
+        let d = c(3744),
+          e = c(9389),
+          f = c(7185),
+          g = d._(c(2201));
         function h(a) {
           let { props: b } = (0, e.getImgProps)(a, {
             defaultLoader: g.default,
@@ -1796,74 +1139,471 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         }
         let i = f.Image;
       },
-      8868: (a, b, c) => {
-        "use strict";
-        a.exports = c(5745).vendored.contexts.RouterContext;
-      },
-      9121: (a) => {
-        "use strict";
-        a.exports = require("next/dist/server/app-render/action-async-storage.external.js");
-      },
-      9294: (a) => {
-        "use strict";
-        a.exports = require("next/dist/server/app-render/work-async-storage.external.js");
-      },
-      9302: (a, b, c) => {
+      5558: () => {},
+      5824: (a, b) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
-          Object.defineProperty(b, "useMergedRef", {
-            enumerable: !0,
-            get: function () {
-              return e;
+          !(function (a, b) {
+            for (var c in b) Object.defineProperty(a, c, { enumerable: !0, get: b[c] });
+          })(b, {
+            VALID_LOADERS: function () {
+              return c;
+            },
+            imageConfigDefault: function () {
+              return d;
             },
           }));
-        let d = c(1442);
-        function e(a, b) {
-          let c = (0, d.useRef)(null),
-            e = (0, d.useRef)(null);
-          return (0, d.useCallback)(
-            (d) => {
-              if (null === d) {
-                let a = c.current;
-                a && ((c.current = null), a());
-                let b = e.current;
-                b && ((e.current = null), b());
-              } else (a && (c.current = f(a, d)), b && (e.current = f(b, d)));
+        let c = ["default", "imgix", "cloudinary", "akamai", "custom"],
+          d = {
+            deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+            imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+            path: "/_next/image",
+            loader: "default",
+            loaderFile: "",
+            domains: [],
+            disableStaticImages: !1,
+            minimumCacheTTL: 60,
+            formats: ["image/webp"],
+            dangerouslyAllowSVG: !1,
+            contentSecurityPolicy: "script-src 'none'; frame-src 'none'; sandbox;",
+            contentDispositionType: "attachment",
+            localPatterns: void 0,
+            remotePatterns: [],
+            qualities: void 0,
+            unoptimized: !1,
+          };
+      },
+      6127: (a, b, c) => {
+        "use strict";
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "Image", {
+            enumerable: !0,
+            get: function () {
+              return u;
             },
-            [a, b],
-          );
+          }));
+        let d = c(4158),
+          e = c(953),
+          f = c(1705),
+          g = e._(c(6860)),
+          h = d._(c(4173)),
+          i = d._(c(1070)),
+          j = c(9151),
+          k = c(3602),
+          l = c(6793);
+        c(3398);
+        let m = c(6954),
+          n = d._(c(8551)),
+          o = c(2408),
+          p = {
+            deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+            imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+            path: "/_next/image",
+            loader: "default",
+            dangerouslyAllowSVG: !1,
+            unoptimized: !1,
+          };
+        function q(a, b, c, d, e, f, g) {
+          let h = null == a ? void 0 : a.src;
+          a &&
+            a["data-loaded-src"] !== h &&
+            ((a["data-loaded-src"] = h),
+            ("decode" in a ? a.decode() : Promise.resolve())
+              .catch(() => {})
+              .then(() => {
+                if (a.parentElement && a.isConnected) {
+                  if (("empty" !== b && e(!0), null == c ? void 0 : c.current)) {
+                    let b = new Event("load");
+                    Object.defineProperty(b, "target", { writable: !1, value: a });
+                    let d = !1,
+                      e = !1;
+                    c.current({
+                      ...b,
+                      nativeEvent: b,
+                      currentTarget: a,
+                      target: a,
+                      isDefaultPrevented: () => d,
+                      isPropagationStopped: () => e,
+                      persist: () => {},
+                      preventDefault: () => {
+                        ((d = !0), b.preventDefault());
+                      },
+                      stopPropagation: () => {
+                        ((e = !0), b.stopPropagation());
+                      },
+                    });
+                  }
+                  (null == d ? void 0 : d.current) && d.current(a);
+                }
+              }));
         }
-        function f(a, b) {
-          if ("function" != typeof a)
-            return (
-              (a.current = b),
-              () => {
-                a.current = null;
-              }
-            );
-          {
-            let c = a(b);
-            return "function" == typeof c ? c : () => a(null);
-          }
+        function r(a) {
+          return g.use ? { fetchPriority: a } : { fetchpriority: a };
         }
+        globalThis.__NEXT_IMAGE_IMPORTED = !0;
+        let s = (0, g.forwardRef)((a, b) => {
+          let {
+              src: c,
+              srcSet: d,
+              sizes: e,
+              height: h,
+              width: i,
+              decoding: j,
+              className: k,
+              style: l,
+              fetchPriority: m,
+              placeholder: n,
+              loading: p,
+              unoptimized: s,
+              fill: t,
+              onLoadRef: u,
+              onLoadingCompleteRef: v,
+              setBlurComplete: w,
+              setShowAltText: x,
+              sizesInput: y,
+              onLoad: z,
+              onError: A,
+              ...B
+            } = a,
+            C = (0, g.useCallback)(
+              (a) => {
+                a && (A && (a.src = a.src), a.complete && q(a, n, u, v, w, s, y));
+              },
+              [c, n, u, v, w, A, s, y],
+            ),
+            D = (0, o.useMergedRef)(b, C);
+          return (0, f.jsx)("img", {
+            ...B,
+            ...r(m),
+            loading: p,
+            width: i,
+            height: h,
+            decoding: j,
+            "data-nimg": t ? "fill" : "1",
+            className: k,
+            style: l,
+            sizes: e,
+            srcSet: d,
+            src: c,
+            ref: D,
+            onLoad: (a) => {
+              q(a.currentTarget, n, u, v, w, s, y);
+            },
+            onError: (a) => {
+              (x(!0), "empty" !== n && w(!0), A && A(a));
+            },
+          });
+        });
+        function t(a) {
+          let { isAppRouter: b, imgAttributes: c } = a,
+            d = {
+              as: "image",
+              imageSrcSet: c.srcSet,
+              imageSizes: c.sizes,
+              crossOrigin: c.crossOrigin,
+              referrerPolicy: c.referrerPolicy,
+              ...r(c.fetchPriority),
+            };
+          return b && h.default.preload
+            ? (h.default.preload(c.src, d), null)
+            : (0, f.jsx)(i.default, {
+                children: (0, f.jsx)(
+                  "link",
+                  { rel: "preload", href: c.srcSet ? void 0 : c.src, ...d },
+                  "__nimg-" + c.src + c.srcSet + c.sizes,
+                ),
+              });
+        }
+        let u = (0, g.forwardRef)((a, b) => {
+          let c = (0, g.useContext)(m.RouterContext),
+            d = (0, g.useContext)(l.ImageConfigContext),
+            e = (0, g.useMemo)(() => {
+              var a;
+              let b = p || d || k.imageConfigDefault,
+                c = [...b.deviceSizes, ...b.imageSizes].sort((a, b) => a - b),
+                e = b.deviceSizes.sort((a, b) => a - b),
+                f = null == (a = b.qualities) ? void 0 : a.sort((a, b) => a - b);
+              return { ...b, allSizes: c, deviceSizes: e, qualities: f };
+            }, [d]),
+            { onLoad: h, onLoadingComplete: i } = a,
+            o = (0, g.useRef)(h);
+          (0, g.useEffect)(() => {
+            o.current = h;
+          }, [h]);
+          let q = (0, g.useRef)(i);
+          (0, g.useEffect)(() => {
+            q.current = i;
+          }, [i]);
+          let [r, u] = (0, g.useState)(!1),
+            [v, w] = (0, g.useState)(!1),
+            { props: x, meta: y } = (0, j.getImgProps)(a, {
+              defaultLoader: n.default,
+              imgConf: e,
+              blurComplete: r,
+              showAltText: v,
+            });
+          return (0, f.jsxs)(f.Fragment, {
+            children: [
+              (0, f.jsx)(s, {
+                ...x,
+                unoptimized: y.unoptimized,
+                placeholder: y.placeholder,
+                fill: y.fill,
+                onLoadRef: o,
+                onLoadingCompleteRef: q,
+                setBlurComplete: u,
+                setShowAltText: w,
+                sizesInput: a.sizes,
+                ref: b,
+              }),
+              y.priority ? (0, f.jsx)(t, { isAppRouter: !c, imgAttributes: x }) : null,
+            ],
+          });
+        });
         ("function" == typeof b.default || ("object" == typeof b.default && null !== b.default)) &&
           void 0 === b.default.__esModule &&
           (Object.defineProperty(b.default, "__esModule", { value: !0 }),
           Object.assign(b.default, b),
           (a.exports = b.default));
       },
-      9533: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 4403, 23)),
-          Promise.resolve().then(c.t.bind(c, 6466, 23)),
-          Promise.resolve().then(c.t.bind(c, 6300, 23)),
-          Promise.resolve().then(c.t.bind(c, 7435, 23)),
-          Promise.resolve().then(c.t.bind(c, 7579, 23)),
-          Promise.resolve().then(c.t.bind(c, 9699, 23)),
-          Promise.resolve().then(c.t.bind(c, 1283, 23)),
-          Promise.resolve().then(c.t.bind(c, 2717, 23)),
-          Promise.resolve().then(c.bind(c, 1003)));
+      6211: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 8327, 23)),
+          Promise.resolve().then(c.t.bind(c, 8406, 23)),
+          Promise.resolve().then(c.t.bind(c, 8e3, 23)),
+          Promise.resolve().then(c.t.bind(c, 2087, 23)),
+          Promise.resolve().then(c.t.bind(c, 1023, 23)),
+          Promise.resolve().then(c.t.bind(c, 9527, 23)),
+          Promise.resolve().then(c.t.bind(c, 2951, 23)),
+          Promise.resolve().then(c.t.bind(c, 1873, 23)),
+          Promise.resolve().then(c.t.bind(c, 9111, 23)));
       },
-      9587: (a, b, c) => {
+      6439: (a) => {
+        "use strict";
+        a.exports = require("next/dist/shared/lib/no-fallback-error.external");
+      },
+      6713: (a) => {
+        "use strict";
+        a.exports = require("next/dist/shared/lib/router/utils/is-bot");
+      },
+      6793: (a, b, c) => {
+        "use strict";
+        a.exports = c(7875).vendored.contexts.ImageConfigContext;
+      },
+      6954: (a, b, c) => {
+        "use strict";
+        a.exports = c(7875).vendored.contexts.RouterContext;
+      },
+      7175: (a, b, c) => {
+        "use strict";
+        a.exports = c(7875).vendored.contexts.HeadManagerContext;
+      },
+      7182: () => {},
+      7185: (a, b, c) => {
+        let { createProxy: d } = c(8250);
+        a.exports = d(
+          "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@15.4.9_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/image-component.js",
+        );
+      },
+      7733: () => {},
+      8068: (a, b, c) => {
+        "use strict";
+        (c.r(b), c.d(b, { default: () => g }));
+        var d = c(8539),
+          e = c(4961),
+          f = c.n(e);
+        function g() {
+          return (0, d.jsxs)("div", {
+            className:
+              "font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20",
+            children: [
+              (0, d.jsxs)("main", {
+                className: "flex flex-col gap-[32px] row-start-2 items-center sm:items-start",
+                children: [
+                  (0, d.jsx)(f(), {
+                    className: "dark:invert",
+                    src: "/next.svg",
+                    alt: "Next.js logo",
+                    width: 180,
+                    height: 38,
+                    priority: !0,
+                  }),
+                  (0, d.jsxs)("ol", {
+                    className:
+                      "font-mono list-inside list-decimal text-sm/6 text-center sm:text-left",
+                    children: [
+                      (0, d.jsxs)("li", {
+                        className: "mb-2 tracking-[-.01em]",
+                        children: [
+                          "Get started by editing",
+                          " ",
+                          (0, d.jsx)("code", {
+                            className:
+                              "bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded",
+                            children: "src/app/page.tsx",
+                          }),
+                          ".",
+                        ],
+                      }),
+                      (0, d.jsx)("li", {
+                        className: "tracking-[-.01em]",
+                        children: "Save and see your changes instantly.",
+                      }),
+                    ],
+                  }),
+                  (0, d.jsxs)("div", {
+                    className: "flex gap-4 items-center flex-col sm:flex-row",
+                    children: [
+                      (0, d.jsxs)("a", {
+                        className:
+                          "rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto",
+                        href: "https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        children: [
+                          (0, d.jsx)(f(), {
+                            className: "dark:invert",
+                            src: "/vercel.svg",
+                            alt: "Vercel logomark",
+                            width: 20,
+                            height: 20,
+                          }),
+                          "Deploy now",
+                        ],
+                      }),
+                      (0, d.jsx)("a", {
+                        className:
+                          "rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]",
+                        href: "https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        children: "Read our docs",
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+              (0, d.jsxs)("footer", {
+                className: "row-start-3 flex gap-[24px] flex-wrap items-center justify-center",
+                children: [
+                  (0, d.jsxs)("a", {
+                    className: "flex items-center gap-2 hover:underline hover:underline-offset-4",
+                    href: "https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    children: [
+                      (0, d.jsx)(f(), {
+                        "aria-hidden": !0,
+                        src: "/file.svg",
+                        alt: "File icon",
+                        width: 16,
+                        height: 16,
+                      }),
+                      "Learn",
+                    ],
+                  }),
+                  (0, d.jsxs)("a", {
+                    className: "flex items-center gap-2 hover:underline hover:underline-offset-4",
+                    href: "https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    children: [
+                      (0, d.jsx)(f(), {
+                        "aria-hidden": !0,
+                        src: "/window.svg",
+                        alt: "Window icon",
+                        width: 16,
+                        height: 16,
+                      }),
+                      "Examples",
+                    ],
+                  }),
+                  (0, d.jsxs)("a", {
+                    className: "flex items-center gap-2 hover:underline hover:underline-offset-4",
+                    href: "https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app",
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    children: [
+                      (0, d.jsx)(f(), {
+                        "aria-hidden": !0,
+                        src: "/globe.svg",
+                        alt: "Globe icon",
+                        width: 16,
+                        height: 16,
+                      }),
+                      "Go to nextjs.org →",
+                    ],
+                  }),
+                ],
+              }),
+            ],
+          });
+        }
+      },
+      8354: (a) => {
+        "use strict";
+        a.exports = require("util");
+      },
+      8452: (a, b, c) => {
+        "use strict";
+        (c.r(b), c.d(b, { default: () => j, metadata: () => i }));
+        var d = c(8539),
+          e = c(6048),
+          f = c.n(e),
+          g = c(1630),
+          h = c.n(g);
+        c(7733);
+        let i = { title: "Create Next App", description: "Generated by create next app" };
+        function j({ children: a }) {
+          return (0, d.jsx)("html", {
+            lang: "en",
+            children: (0, d.jsx)("body", {
+              className: `${f().variable} ${h().variable} antialiased`,
+              children: a,
+            }),
+          });
+        }
+      },
+      8551: (a, b) => {
+        "use strict";
+        function c(a) {
+          var b;
+          let { config: c, src: d, width: e, quality: f } = a,
+            g =
+              f ||
+              (null == (b = c.qualities)
+                ? void 0
+                : b.reduce((a, b) => (Math.abs(b - 75) < Math.abs(a - 75) ? b : a))) ||
+              75;
+          return (
+            c.path +
+            "?url=" +
+            encodeURIComponent(d) +
+            "&w=" +
+            e +
+            "&q=" +
+            g +
+            (d.startsWith("/_next/static/media/"), "")
+          );
+        }
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "default", {
+            enumerable: !0,
+            get: function () {
+              return d;
+            },
+          }),
+          (c.__next_img_default = !0));
+        let d = c;
+      },
+      8613: (a, b, c) => {
+        "use strict";
+        a.exports = c(7875).vendored.contexts.AmpContext;
+      },
+      9121: (a) => {
+        "use strict";
+        a.exports = require("next/dist/server/app-render/action-async-storage.external.js");
+      },
+      9151: (a, b, c) => {
         "use strict";
         (Object.defineProperty(b, "__esModule", { value: !0 }),
           Object.defineProperty(b, "getImgProps", {
@@ -1872,9 +1612,9 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
               return i;
             },
           }),
-          c(3082));
-        let d = c(8018),
-          e = c(1358),
+          c(3398));
+        let d = c(2798),
+          e = c(3602),
           f = ["-moz-initial", "fill", "none", "scale-down", void 0];
         function g(a) {
           return void 0 !== a.default;
@@ -2123,13 +1863,273 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           };
         }
       },
-      9959: (a, b, c) => {
+      9294: (a) => {
         "use strict";
-        a.exports = c(5745).vendored.contexts.AmpContext;
+        a.exports = require("next/dist/server/app-render/work-async-storage.external.js");
+      },
+      9389: (a, b, c) => {
+        "use strict";
+        (Object.defineProperty(b, "__esModule", { value: !0 }),
+          Object.defineProperty(b, "getImgProps", {
+            enumerable: !0,
+            get: function () {
+              return i;
+            },
+          }),
+          c(1768));
+        let d = c(2268),
+          e = c(5824),
+          f = ["-moz-initial", "fill", "none", "scale-down", void 0];
+        function g(a) {
+          return void 0 !== a.default;
+        }
+        function h(a) {
+          return void 0 === a
+            ? a
+            : "number" == typeof a
+              ? Number.isFinite(a)
+                ? a
+                : NaN
+              : "string" == typeof a && /^[0-9]+$/.test(a)
+                ? parseInt(a, 10)
+                : NaN;
+        }
+        function i(a, b) {
+          var c, i;
+          let j,
+            k,
+            l,
+            {
+              src: m,
+              sizes: n,
+              unoptimized: o = !1,
+              priority: p = !1,
+              loading: q,
+              className: r,
+              quality: s,
+              width: t,
+              height: u,
+              fill: v = !1,
+              style: w,
+              overrideSrc: x,
+              onLoad: y,
+              onLoadingComplete: z,
+              placeholder: A = "empty",
+              blurDataURL: B,
+              fetchPriority: C,
+              decoding: D = "async",
+              layout: E,
+              objectFit: F,
+              objectPosition: G,
+              lazyBoundary: H,
+              lazyRoot: I,
+              ...J
+            } = a,
+            { imgConf: K, showAltText: L, blurComplete: M, defaultLoader: N } = b,
+            O = K || e.imageConfigDefault;
+          if ("allSizes" in O) j = O;
+          else {
+            let a = [...O.deviceSizes, ...O.imageSizes].sort((a, b) => a - b),
+              b = O.deviceSizes.sort((a, b) => a - b),
+              d = null == (c = O.qualities) ? void 0 : c.sort((a, b) => a - b);
+            j = { ...O, allSizes: a, deviceSizes: b, qualities: d };
+          }
+          if (void 0 === N)
+            throw Object.defineProperty(
+              Error(
+                "images.loaderFile detected but the file is missing default export.\nRead more: https://nextjs.org/docs/messages/invalid-images-config",
+              ),
+              "__NEXT_ERROR_CODE",
+              { value: "E163", enumerable: !1, configurable: !0 },
+            );
+          let P = J.loader || N;
+          (delete J.loader, delete J.srcSet);
+          let Q = "__next_img_default" in P;
+          if (Q) {
+            if ("custom" === j.loader)
+              throw Object.defineProperty(
+                Error(
+                  'Image with src "' +
+                    m +
+                    '" is missing "loader" prop.\nRead more: https://nextjs.org/docs/messages/next-image-missing-loader',
+                ),
+                "__NEXT_ERROR_CODE",
+                { value: "E252", enumerable: !1, configurable: !0 },
+              );
+          } else {
+            let a = P;
+            P = (b) => {
+              let { config: c, ...d } = b;
+              return a(d);
+            };
+          }
+          if (E) {
+            "fill" === E && (v = !0);
+            let a = {
+              intrinsic: { maxWidth: "100%", height: "auto" },
+              responsive: { width: "100%", height: "auto" },
+            }[E];
+            a && (w = { ...w, ...a });
+            let b = { responsive: "100vw", fill: "100vw" }[E];
+            b && !n && (n = b);
+          }
+          let R = "",
+            S = h(t),
+            T = h(u);
+          if ((i = m) && "object" == typeof i && (g(i) || void 0 !== i.src)) {
+            let a = g(m) ? m.default : m;
+            if (!a.src)
+              throw Object.defineProperty(
+                Error(
+                  "An object should only be passed to the image component src parameter if it comes from a static image import. It must include src. Received " +
+                    JSON.stringify(a),
+                ),
+                "__NEXT_ERROR_CODE",
+                { value: "E460", enumerable: !1, configurable: !0 },
+              );
+            if (!a.height || !a.width)
+              throw Object.defineProperty(
+                Error(
+                  "An object should only be passed to the image component src parameter if it comes from a static image import. It must include height and width. Received " +
+                    JSON.stringify(a),
+                ),
+                "__NEXT_ERROR_CODE",
+                { value: "E48", enumerable: !1, configurable: !0 },
+              );
+            if (((k = a.blurWidth), (l = a.blurHeight), (B = B || a.blurDataURL), (R = a.src), !v))
+              if (S || T) {
+                if (S && !T) {
+                  let b = S / a.width;
+                  T = Math.round(a.height * b);
+                } else if (!S && T) {
+                  let b = T / a.height;
+                  S = Math.round(a.width * b);
+                }
+              } else ((S = a.width), (T = a.height));
+          }
+          let U = !p && ("lazy" === q || void 0 === q);
+          ((!(m = "string" == typeof m ? m : R) ||
+            m.startsWith("data:") ||
+            m.startsWith("blob:")) &&
+            ((o = !0), (U = !1)),
+            j.unoptimized && (o = !0),
+            Q && !j.dangerouslyAllowSVG && m.split("?", 1)[0].endsWith(".svg") && (o = !0));
+          let V = h(s),
+            W = Object.assign(
+              v
+                ? {
+                    position: "absolute",
+                    height: "100%",
+                    width: "100%",
+                    left: 0,
+                    top: 0,
+                    right: 0,
+                    bottom: 0,
+                    objectFit: F,
+                    objectPosition: G,
+                  }
+                : {},
+              L ? {} : { color: "transparent" },
+              w,
+            ),
+            X =
+              M || "empty" === A
+                ? null
+                : "blur" === A
+                  ? 'url("data:image/svg+xml;charset=utf-8,' +
+                    (0, d.getImageBlurSvg)({
+                      widthInt: S,
+                      heightInt: T,
+                      blurWidth: k,
+                      blurHeight: l,
+                      blurDataURL: B || "",
+                      objectFit: W.objectFit,
+                    }) +
+                    '")'
+                  : 'url("' + A + '")',
+            Y = f.includes(W.objectFit)
+              ? "fill" === W.objectFit
+                ? "100% 100%"
+                : "cover"
+              : W.objectFit,
+            Z = X
+              ? {
+                  backgroundSize: Y,
+                  backgroundPosition: W.objectPosition || "50% 50%",
+                  backgroundRepeat: "no-repeat",
+                  backgroundImage: X,
+                }
+              : {},
+            $ = (function (a) {
+              let {
+                config: b,
+                src: c,
+                unoptimized: d,
+                width: e,
+                quality: f,
+                sizes: g,
+                loader: h,
+              } = a;
+              if (d) return { src: c, srcSet: void 0, sizes: void 0 };
+              let { widths: i, kind: j } = (function (a, b, c) {
+                  let { deviceSizes: d, allSizes: e } = a;
+                  if (c) {
+                    let a = /(^|\s)(1?\d?\d)vw/g,
+                      b = [];
+                    for (let d; (d = a.exec(c)); ) b.push(parseInt(d[2]));
+                    if (b.length) {
+                      let a = 0.01 * Math.min(...b);
+                      return { widths: e.filter((b) => b >= d[0] * a), kind: "w" };
+                    }
+                    return { widths: e, kind: "w" };
+                  }
+                  return "number" != typeof b
+                    ? { widths: d, kind: "w" }
+                    : {
+                        widths: [
+                          ...new Set(
+                            [b, 2 * b].map((a) => e.find((b) => b >= a) || e[e.length - 1]),
+                          ),
+                        ],
+                        kind: "x",
+                      };
+                })(b, e, g),
+                k = i.length - 1;
+              return {
+                sizes: g || "w" !== j ? g : "100vw",
+                srcSet: i
+                  .map(
+                    (a, d) =>
+                      h({ config: b, src: c, quality: f, width: a }) +
+                      " " +
+                      ("w" === j ? a : d + 1) +
+                      j,
+                  )
+                  .join(", "),
+                src: h({ config: b, src: c, quality: f, width: i[k] }),
+              };
+            })({ config: j, src: m, unoptimized: o, width: S, quality: V, sizes: n, loader: P });
+          return {
+            props: {
+              ...J,
+              loading: U ? "lazy" : q,
+              fetchPriority: C,
+              width: S,
+              height: T,
+              decoding: D,
+              className: r,
+              style: { ...W, ...Z },
+              sizes: $.sizes,
+              srcSet: $.srcSet,
+              src: x || $.src,
+            },
+            meta: { unoptimized: o, priority: p, placeholder: A, fill: v },
+          };
+        }
       },
     }));
   var b = require("../webpack-runtime.js");
   b.C(a);
-  var c = b.X(0, [169, 232], () => b((b.s = 3249)));
+  var c = b.X(0, [827, 10], () => b((b.s = 647)));
   module.exports = c;
 })();

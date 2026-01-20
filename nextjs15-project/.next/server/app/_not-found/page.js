@@ -7,28 +7,7 @@
         "use strict";
         a.exports = require("next/dist/shared/lib/router/utils/app-paths");
       },
-      816: () => {},
-      846: (a) => {
-        "use strict";
-        a.exports = require("next/dist/compiled/next-server/app-page.runtime.prod.js");
-      },
-      1025: (a) => {
-        "use strict";
-        a.exports = require("next/dist/server/app-render/dynamic-access-async-storage.external.js");
-      },
-      1040: (a, b, c) => {
-        "use strict";
-        (c.r(b), c.d(b, { default: () => e }));
-        var d = c(9378);
-        let e = async (a) => [
-          {
-            type: "image/x-icon",
-            sizes: "16x16",
-            url: (0, d.fillMetadataSegment)(".", await a.params, "favicon.ico") + "",
-          },
-        ];
-      },
-      1102: (a, b, c) => {
+      668: (a, b, c) => {
         "use strict";
         (c.r(b),
           c.d(b, {
@@ -39,34 +18,34 @@
             routeModule: () => J,
             tree: () => G,
           }));
-        var d = c(3807),
-          e = c(656),
-          f = c(2220),
-          g = c(1857),
-          h = c(3703),
-          i = c(7103),
-          j = c(7910),
-          k = c(6019),
-          l = c(6641),
-          m = c(1957),
-          n = c(7298),
-          o = c(8892),
-          p = c(8109),
+        var d = c(6205),
+          e = c(682),
+          f = c(10),
+          g = c(1851),
+          h = c(5721),
+          i = c(5241),
+          j = c(6432),
+          k = c(3937),
+          l = c(9859),
+          m = c(23),
+          n = c(2560),
+          o = c(4134),
+          p = c(6107),
           q = c(261),
-          r = c(9076),
-          s = c(7793),
+          r = c(8290),
+          s = c(6447),
           t = c(6713),
-          u = c(1789),
-          v = c(2390),
-          w = c(2714),
-          x = c(5191),
-          y = c(4665),
-          z = c(8051),
+          u = c(8787),
+          v = c(1312),
+          w = c(5332),
+          x = c(2525),
+          y = c(6763),
+          z = c(8345),
           A = c(6439),
-          B = c(2173),
+          B = c(8327),
           C = c.n(B),
-          D = c(8805),
-          E = c(1452),
+          D = c(8707),
+          E = c(5538),
           F = {};
         for (let a in D)
           0 >
@@ -92,7 +71,7 @@
                       {},
                       {
                         page: [
-                          () => Promise.resolve().then(c.t.bind(c, 8761, 23)),
+                          () => Promise.resolve().then(c.t.bind(c, 2455, 23)),
                           "next/dist/client/components/builtin/not-found.js",
                         ],
                       },
@@ -103,23 +82,23 @@
               },
               {
                 layout: [
-                  () => Promise.resolve().then(c.bind(c, 5983)),
+                  () => Promise.resolve().then(c.bind(c, 8452)),
                   "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs15-project/src/app/layout.tsx",
                 ],
                 "global-error": [
-                  () => Promise.resolve().then(c.t.bind(c, 2173, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 8327, 23)),
                   "next/dist/client/components/builtin/global-error.js",
                 ],
                 forbidden: [
-                  () => Promise.resolve().then(c.t.bind(c, 804, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 7634, 23)),
                   "next/dist/client/components/builtin/forbidden.js",
                 ],
                 unauthorized: [
-                  () => Promise.resolve().then(c.t.bind(c, 919, 23)),
+                  () => Promise.resolve().then(c.t.bind(c, 6381, 23)),
                   "next/dist/client/components/builtin/unauthorized.js",
                 ],
                 metadata: {
-                  icon: [async (a) => (await Promise.resolve().then(c.bind(c, 1040))).default(a)],
+                  icon: [async (a) => (await Promise.resolve().then(c.bind(c, 1518))).default(a)],
                   apple: [],
                   openGraph: [],
                   twitter: [],
@@ -696,20 +675,40 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           }
         }
       },
+      846: (a) => {
+        "use strict";
+        a.exports = require("next/dist/compiled/next-server/app-page.runtime.prod.js");
+      },
+      1025: (a) => {
+        "use strict";
+        a.exports = require("next/dist/server/app-render/dynamic-access-async-storage.external.js");
+      },
+      1518: (a, b, c) => {
+        "use strict";
+        (c.r(b), c.d(b, { default: () => e }));
+        var d = c(688);
+        let e = async (a) => [
+          {
+            type: "image/x-icon",
+            sizes: "16x16",
+            url: (0, d.fillMetadataSegment)(".", await a.params, "favicon.ico") + "",
+          },
+        ];
+      },
       3033: (a) => {
         "use strict";
         a.exports = require("next/dist/server/app-render/work-unit-async-storage.external.js");
       },
-      3037: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 2173, 23)),
-          Promise.resolve().then(c.t.bind(c, 8436, 23)),
-          Promise.resolve().then(c.t.bind(c, 34, 23)),
-          Promise.resolve().then(c.t.bind(c, 269, 23)),
-          Promise.resolve().then(c.t.bind(c, 5753, 23)),
-          Promise.resolve().then(c.t.bind(c, 7041, 23)),
-          Promise.resolve().then(c.t.bind(c, 4409, 23)),
-          Promise.resolve().then(c.t.bind(c, 4451, 23)),
-          Promise.resolve().then(c.t.bind(c, 6249, 23)));
+      3163: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 5281, 23)),
+          Promise.resolve().then(c.t.bind(c, 4872, 23)),
+          Promise.resolve().then(c.t.bind(c, 6761, 23)),
+          Promise.resolve().then(c.t.bind(c, 9657, 23)),
+          Promise.resolve().then(c.t.bind(c, 2317, 23)),
+          Promise.resolve().then(c.t.bind(c, 3541, 23)),
+          Promise.resolve().then(c.t.bind(c, 3389, 23)),
+          Promise.resolve().then(c.t.bind(c, 3127, 23)),
+          Promise.resolve().then(c.bind(c, 9781)));
       },
       3295: (a) => {
         "use strict";
@@ -719,15 +718,41 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         "use strict";
         a.exports = require("path");
       },
-      5983: (a, b, c) => {
+      5558: () => {},
+      6211: (a, b, c) => {
+        (Promise.resolve().then(c.t.bind(c, 8327, 23)),
+          Promise.resolve().then(c.t.bind(c, 8406, 23)),
+          Promise.resolve().then(c.t.bind(c, 8e3, 23)),
+          Promise.resolve().then(c.t.bind(c, 2087, 23)),
+          Promise.resolve().then(c.t.bind(c, 1023, 23)),
+          Promise.resolve().then(c.t.bind(c, 9527, 23)),
+          Promise.resolve().then(c.t.bind(c, 2951, 23)),
+          Promise.resolve().then(c.t.bind(c, 1873, 23)),
+          Promise.resolve().then(c.t.bind(c, 9111, 23)));
+      },
+      6439: (a) => {
+        "use strict";
+        a.exports = require("next/dist/shared/lib/no-fallback-error.external");
+      },
+      6713: (a) => {
+        "use strict";
+        a.exports = require("next/dist/shared/lib/router/utils/is-bot");
+      },
+      7182: () => {},
+      7733: () => {},
+      8354: (a) => {
+        "use strict";
+        a.exports = require("util");
+      },
+      8452: (a, b, c) => {
         "use strict";
         (c.r(b), c.d(b, { default: () => j, metadata: () => i }));
-        var d = c(1645),
-          e = c(146),
+        var d = c(8539),
+          e = c(6048),
           f = c.n(e),
-          g = c(1140),
+          g = c(1630),
           h = c.n(g);
-        c(6231);
+        c(7733);
         let i = { title: "Create Next App", description: "Generated by create next app" };
         function j({ children: a }) {
           return (0, d.jsx)("html", {
@@ -739,20 +764,6 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
           });
         }
       },
-      6231: () => {},
-      6439: (a) => {
-        "use strict";
-        a.exports = require("next/dist/shared/lib/no-fallback-error.external");
-      },
-      6713: (a) => {
-        "use strict";
-        a.exports = require("next/dist/shared/lib/router/utils/is-bot");
-      },
-      7792: () => {},
-      8354: (a) => {
-        "use strict";
-        a.exports = require("util");
-      },
       9121: (a) => {
         "use strict";
         a.exports = require("next/dist/server/app-render/action-async-storage.external.js");
@@ -761,20 +772,9 @@ see more here https://nextjs.org/docs/messages/app-static-to-dynamic-error`),
         "use strict";
         a.exports = require("next/dist/server/app-render/work-async-storage.external.js");
       },
-      9533: (a, b, c) => {
-        (Promise.resolve().then(c.t.bind(c, 4403, 23)),
-          Promise.resolve().then(c.t.bind(c, 6466, 23)),
-          Promise.resolve().then(c.t.bind(c, 6300, 23)),
-          Promise.resolve().then(c.t.bind(c, 7435, 23)),
-          Promise.resolve().then(c.t.bind(c, 7579, 23)),
-          Promise.resolve().then(c.t.bind(c, 9699, 23)),
-          Promise.resolve().then(c.t.bind(c, 1283, 23)),
-          Promise.resolve().then(c.t.bind(c, 2717, 23)),
-          Promise.resolve().then(c.bind(c, 1003)));
-      },
     }));
   var b = require("../../webpack-runtime.js");
   b.C(a);
-  var c = b.X(0, [169, 232], () => b((b.s = 1102)));
+  var c = b.X(0, [827, 10], () => b((b.s = 668)));
   module.exports = c;
 })();

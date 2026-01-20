@@ -4,15 +4,7 @@
   ((a.id = 636),
     (a.ids = [636]),
     (a.modules = {
-      2015: (a) => {
-        a.exports = require("react");
-      },
-      2403: (a, b) => {
-        b._ = function (a) {
-          return a && a.__esModule ? a : { default: a };
-        };
-      },
-      6036: (a, b, c) => {
+      376: (a, b, c) => {
         (Object.defineProperty(b, "__esModule", { value: !0 }),
           Object.defineProperty(b, "default", {
             enumerable: !0,
@@ -23,7 +15,7 @@
         let d = c(2403),
           e = c(8732),
           f = d._(c(2015)),
-          g = c(7778);
+          g = c(9030);
         async function h(a) {
           let { Component: b, ctx: c } = a;
           return { pageProps: await (0, g.loadGetInitialProps)(b, c) };
@@ -43,7 +35,18 @@
             Object.assign(b.default, b),
             (a.exports = b.default)));
       },
-      7778: (a, b) => {
+      2015: (a) => {
+        a.exports = require("react");
+      },
+      2403: (a, b) => {
+        b._ = function (a) {
+          return a && a.__esModule ? a : { default: a };
+        };
+      },
+      8732: (a) => {
+        a.exports = require("react/jsx-runtime");
+      },
+      9030: (a, b) => {
         (Object.defineProperty(b, "__esModule", { value: !0 }),
           !(function (a, b) {
             for (var c in b) Object.defineProperty(a, c, { enumerable: !0, get: b[c] });
@@ -183,12 +186,9 @@
           return JSON.stringify({ message: a.message, stack: a.stack });
         }
       },
-      8732: (a) => {
-        a.exports = require("react/jsx-runtime");
-      },
     }));
   var b = require("../webpack-runtime.js");
   b.C(a);
-  var c = b((b.s = 6036));
+  var c = b((b.s = 376));
   module.exports = c;
 })();

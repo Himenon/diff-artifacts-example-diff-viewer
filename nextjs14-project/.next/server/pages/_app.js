@@ -4,7 +4,7 @@
   ((e.id = 888),
     (e.ids = [888]),
     (e.modules = {
-      5439: (e, t, r) => {
+      6059: (e, t, r) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "default", {
             enumerable: !0,
@@ -15,7 +15,7 @@
         let n = r(5157),
           o = r(997),
           i = n._(r(6689)),
-          u = r(7440);
+          u = r(5662);
         async function s(e) {
           let { Component: t, ctx: r } = e;
           return { pageProps: await (0, u.loadGetInitialProps)(t, r) };
@@ -35,7 +35,7 @@
             Object.assign(t.default, t),
             (e.exports = t.default)));
       },
-      7440: (e, t) => {
+      5662: (e, t) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
             for (var r in t) Object.defineProperty(e, r, { enumerable: !0, get: t[r] });
@@ -185,6 +185,6 @@
     }));
   var t = require("../webpack-runtime.js");
   t.C(e);
-  var r = t((t.s = 5439));
+  var r = t((t.s = 6059));
   module.exports = r;
 })();
