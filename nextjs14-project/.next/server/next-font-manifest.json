@@ -1,11 +1,15 @@
 {
-  "pages": {},
   "app": {
-    "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs14-project/src/app/layout": [
-      "static/media/463dafcda517f24f-s.p.woff",
-      "static/media/4473ecc91f70f139-s.p.woff"
+    "[project]/apps/nextjs14-project/src/app/_not-found/page": [
+      "static/media/GeistVF-s.p.4c3c0b96.woff",
+      "static/media/GeistMonoVF-s.p.2cee7d16.woff"
+    ],
+    "[project]/apps/nextjs14-project/src/app/page": [
+      "static/media/GeistVF-s.p.4c3c0b96.woff",
+      "static/media/GeistMonoVF-s.p.2cee7d16.woff"
     ]
   },
   "appUsingSizeAdjust": true,
+  "pages": {},
   "pagesUsingSizeAdjust": false
 }

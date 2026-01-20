@@ -1,2 +1,2 @@
 self.__RSC_SERVER_MANIFEST =
-  '{"node":{},"edge":{},"encryptionKey":"process.env.NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"}';
+  '{\n  "node": {},\n  "edge": {},\n  "encryptionKey": "uzFp/entWJgAQfTmMMSb1lv+Kx4cb34QoAkCHmNDBJQ="\n}';

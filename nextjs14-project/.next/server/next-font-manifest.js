@@ -1,2 +1,2 @@
 self.__NEXT_FONT_MANIFEST =
-  '{"pages":{},"app":{"/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs14-project/src/app/layout":["static/media/463dafcda517f24f-s.p.woff","static/media/4473ecc91f70f139-s.p.woff"]},"appUsingSizeAdjust":true,"pagesUsingSizeAdjust":false}';
+  '{\n  "app": {\n    "[project]/apps/nextjs14-project/src/app/_not-found/page": [\n      "static/media/GeistVF-s.p.4c3c0b96.woff",\n      "static/media/GeistMonoVF-s.p.2cee7d16.woff"\n    ],\n    "[project]/apps/nextjs14-project/src/app/page": [\n      "static/media/GeistVF-s.p.4c3c0b96.woff",\n      "static/media/GeistMonoVF-s.p.2cee7d16.woff"\n    ]\n  },\n  "appUsingSizeAdjust": true,\n  "pages": {},\n  "pagesUsingSizeAdjust": false\n}';
