@@ -4,7 +4,7 @@
   ((e.id = 820),
     (e.ids = [820, 660]),
     (e.modules = {
-      9453: (e, t) => {
+      68: (e, t) => {
         Object.defineProperty(t, "l", {
           enumerable: !0,
           get: function () {
@@ -20,7 +20,7 @@
           },
         });
       },
-      8613: (e, t, r) => {
+      1888: (e, t, r) => {
         (r.r(t),
           r.d(t, {
             config: () => h,
@@ -36,14 +36,14 @@
             unstable_getStaticPaths: () => m,
             unstable_getStaticProps: () => b,
           }));
-        var n = r(913),
-          o = r(9077),
-          l = r(9453),
-          a = r(9192),
+        var n = r(4653),
+          o = r(5750),
+          l = r(68),
+          a = r(8245),
           i = r.n(a),
-          u = r(5439),
+          u = r(6059),
           d = r.n(u),
-          s = r(9737);
+          s = r(6985);
         let p = (0, l.l)(s, "default"),
           c = (0, l.l)(s, "getStaticProps"),
           f = (0, l.l)(s, "getStaticPaths"),
@@ -67,7 +67,7 @@
             userland: s,
           });
       },
-      5439: (e, t, r) => {
+      6059: (e, t, r) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "default", {
             enumerable: !0,
@@ -78,7 +78,7 @@
         let n = r(5157),
           o = r(997),
           l = n._(r(6689)),
-          a = r(7440);
+          a = r(5662);
         async function i(e) {
           let { Component: t, ctx: r } = e;
           return { pageProps: await (0, a.loadGetInitialProps)(t, r) };
@@ -98,7 +98,7 @@
             Object.assign(t.default, t),
             (e.exports = t.default)));
       },
-      9737: (e, t, r) => {
+      6985: (e, t, r) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "default", {
             enumerable: !0,
@@ -109,7 +109,7 @@
         let n = r(5157),
           o = r(997),
           l = n._(r(6689)),
-          a = n._(r(9989)),
+          a = n._(r(470)),
           i = {
             400: "Bad Request",
             404: "This page could not be found",
@@ -203,7 +203,7 @@
             Object.assign(t.default, t),
             (e.exports = t.default)));
       },
-      5072: (e, t) => {
+      5632: (e, t) => {
         function r(e) {
           let { ampFirst: t = !1, hybrid: r = !1, hasQuery: n = !1 } = void 0 === e ? {} : e;
           return t || (r && n);
@@ -216,7 +216,7 @@
             },
           }));
       },
-      9989: (e, t, r) => {
+      470: (e, t, r) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
             for (var r in t) Object.defineProperty(e, r, { enumerable: !0, get: t[r] });
@@ -232,10 +232,10 @@
           o = r(8301),
           l = r(997),
           a = o._(r(6689)),
-          i = n._(r(875)),
-          u = r(7730),
-          d = r(4913),
-          s = r(5072);
+          i = n._(r(7092)),
+          u = r(6080),
+          d = r(4403),
+          s = r(5632);
         function p(e) {
           void 0 === e && (e = !1);
           let t = [(0, l.jsx)("meta", { charSet: "utf-8" })];
@@ -255,7 +255,7 @@
                 )
               : e.concat(t);
         }
-        r(6651);
+        r(8912);
         let f = ["name", "httpEquiv", "charSet", "itemProp"];
         function g(e, t) {
           let { inAmpMode: r } = t;
@@ -338,7 +338,7 @@
           Object.assign(t.default, t),
           (e.exports = t.default));
       },
-      875: (e, t, r) => {
+      7092: (e, t, r) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "default", {
             enumerable: !0,
@@ -391,7 +391,7 @@
           );
         }
       },
-      6651: (e, t) => {
+      8912: (e, t) => {
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "warnOnce", {
             enumerable: !0,
@@ -401,7 +401,7 @@
           }));
         let r = (e) => {};
       },
-      9077: (e, t) => {
+      5750: (e, t) => {
         var r;
         (Object.defineProperty(t, "x", {
           enumerable: !0,
@@ -416,11 +416,11 @@
               (e.APP_ROUTE = "APP_ROUTE"));
           })(r || (r = {})));
       },
-      7730: (e, t, r) => {
-        e.exports = r(913).vendored.contexts.AmpContext;
+      6080: (e, t, r) => {
+        e.exports = r(4653).vendored.contexts.AmpContext;
       },
-      4913: (e, t, r) => {
-        e.exports = r(913).vendored.contexts.HeadManagerContext;
+      4403: (e, t, r) => {
+        e.exports = r(4653).vendored.contexts.HeadManagerContext;
       },
       2785: (e) => {
         e.exports = require("next/dist/compiled/next-server/pages.runtime.prod.js");
@@ -462,6 +462,6 @@
   var t = require("../webpack-runtime.js");
   t.C(e);
   var r = (e) => t((t.s = e)),
-    n = t.X(0, [192], () => r(8613));
+    n = t.X(0, [245], () => r(1888));
   module.exports = n;
 })();

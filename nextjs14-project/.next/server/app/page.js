@@ -27,7 +27,7 @@
         "use strict";
         e.exports = require("url");
       },
-      9032: (e, t, r) => {
+      5661: (e, t, r) => {
         "use strict";
         (r.r(t),
           r.d(t, {
@@ -38,14 +38,14 @@
             routeModule: () => p,
             tree: () => u,
           }),
-          r(7946),
-          r(603),
-          r(8714));
-        var n = r(3653),
-          i = r(4966),
-          o = r(6070),
+          r(7073),
+          r(1818),
+          r(7949));
+        var n = r(2528),
+          i = r(6833),
+          o = r(3398),
           a = r.n(o),
-          s = r(2555),
+          s = r(3484),
           l = {};
         for (let e in s)
           0 >
@@ -67,11 +67,11 @@
                 {},
                 {
                   page: [
-                    () => Promise.resolve().then(r.bind(r, 7946)),
+                    () => Promise.resolve().then(r.bind(r, 7073)),
                     "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs14-project/src/app/page.tsx",
                   ],
                   metadata: {
-                    icon: [async (e) => (await Promise.resolve().then(r.bind(r, 7275))).default(e)],
+                    icon: [async (e) => (await Promise.resolve().then(r.bind(r, 2228))).default(e)],
                     apple: [],
                     openGraph: [],
                     twitter: [],
@@ -82,15 +82,15 @@
             },
             {
               layout: [
-                () => Promise.resolve().then(r.bind(r, 603)),
+                () => Promise.resolve().then(r.bind(r, 1818)),
                 "/home/runner/work/diff-artifacts-example/diff-artifacts-example/apps/nextjs14-project/src/app/layout.tsx",
               ],
               "not-found": [
-                () => Promise.resolve().then(r.t.bind(r, 8714, 23)),
+                () => Promise.resolve().then(r.t.bind(r, 7949, 23)),
                 "next/dist/client/components/not-found-error",
               ],
               metadata: {
-                icon: [async (e) => (await Promise.resolve().then(r.bind(r, 7275))).default(e)],
+                icon: [async (e) => (await Promise.resolve().then(r.bind(r, 2228))).default(e)],
                 apple: [],
                 openGraph: [],
                 twitter: [],
@@ -115,19 +115,19 @@
             userland: { loaderTree: u },
           });
       },
-      200: (e, t, r) => {
-        (Promise.resolve().then(r.t.bind(r, 417, 23)),
-          Promise.resolve().then(r.t.bind(r, 181, 23)),
-          Promise.resolve().then(r.t.bind(r, 7814, 23)),
-          Promise.resolve().then(r.t.bind(r, 5266, 23)),
-          Promise.resolve().then(r.t.bind(r, 490, 23)),
-          Promise.resolve().then(r.t.bind(r, 2648, 23)));
+      8824: (e, t, r) => {
+        (Promise.resolve().then(r.t.bind(r, 8153, 23)),
+          Promise.resolve().then(r.t.bind(r, 2781, 23)),
+          Promise.resolve().then(r.t.bind(r, 314, 23)),
+          Promise.resolve().then(r.t.bind(r, 7076, 23)),
+          Promise.resolve().then(r.t.bind(r, 2843, 23)),
+          Promise.resolve().then(r.t.bind(r, 8043, 23)));
       },
-      7246: (e, t, r) => {
-        Promise.resolve().then(r.t.bind(r, 7256, 23));
+      2031: (e, t, r) => {
+        Promise.resolve().then(r.t.bind(r, 8062, 23));
       },
-      102: () => {},
-      7256: (e, t, r) => {
+      58: () => {},
+      8062: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "Image", {
@@ -136,18 +136,18 @@
               return x;
             },
           }));
-        let n = r(4253),
-          i = r(5406),
-          o = r(2064),
-          a = i._(r(5032)),
-          s = n._(r(5517)),
-          l = n._(r(7509)),
-          u = r(8038),
-          c = r(8628),
-          f = r(4357);
-        r(6752);
-        let d = r(4776),
-          p = n._(r(8655)),
+        let n = r(1404),
+          i = r(2610),
+          o = r(2533),
+          a = i._(r(5731)),
+          s = n._(r(7098)),
+          l = n._(r(2035)),
+          u = r(9393),
+          c = r(6997),
+          f = r(4948);
+        r(7705);
+        let d = r(4654),
+          p = n._(r(9657)),
           m = {
             deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
             imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
@@ -318,23 +318,23 @@
           Object.assign(t.default, t),
           (e.exports = t.default));
       },
-      7324: (e, t, r) => {
+      8903: (e, t, r) => {
         "use strict";
-        e.exports = r(1880).vendored.contexts.AmpContext;
+        e.exports = r(6739).vendored.contexts.AmpContext;
       },
-      9354: (e, t, r) => {
+      9137: (e, t, r) => {
         "use strict";
-        e.exports = r(1880).vendored.contexts.HeadManagerContext;
+        e.exports = r(6739).vendored.contexts.HeadManagerContext;
       },
-      4357: (e, t, r) => {
+      4948: (e, t, r) => {
         "use strict";
-        e.exports = r(1880).vendored.contexts.ImageConfigContext;
+        e.exports = r(6739).vendored.contexts.ImageConfigContext;
       },
-      4776: (e, t, r) => {
+      4654: (e, t, r) => {
         "use strict";
-        e.exports = r(1880).vendored.contexts.RouterContext;
+        e.exports = r(6739).vendored.contexts.RouterContext;
       },
-      4640: (e, t) => {
+      2755: (e, t) => {
         "use strict";
         function r(e) {
           let { ampFirst: t = !1, hybrid: r = !1, hasQuery: n = !1 } = void 0 === e ? {} : e;
@@ -348,7 +348,7 @@
             },
           }));
       },
-      8038: (e, t, r) => {
+      9393: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "getImgProps", {
@@ -357,9 +357,9 @@
               return s;
             },
           }),
-          r(6752));
-        let n = r(1409),
-          i = r(8628);
+          r(7705));
+        let n = r(3714),
+          i = r(6997);
         function o(e) {
           return void 0 !== e.default;
         }
@@ -590,7 +590,7 @@
           };
         }
       },
-      7509: (e, t, r) => {
+      2035: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -603,14 +603,14 @@
               return f;
             },
           }));
-        let n = r(4253),
-          i = r(5406),
-          o = r(2064),
-          a = i._(r(5032)),
-          s = n._(r(4963)),
-          l = r(7324),
-          u = r(9354),
-          c = r(4640);
+        let n = r(1404),
+          i = r(2610),
+          o = r(2533),
+          a = i._(r(5731)),
+          s = n._(r(9828)),
+          l = r(8903),
+          u = r(9137),
+          c = r(2755);
         function f(e) {
           void 0 === e && (e = !1);
           let t = [(0, o.jsx)("meta", { charSet: "utf-8" })];
@@ -630,7 +630,7 @@
                 )
               : e.concat(t);
         }
-        r(6752);
+        r(7705);
         let p = ["name", "httpEquiv", "charSet", "itemProp"];
         function m(e, t) {
           let { inAmpMode: r } = t;
@@ -713,7 +713,7 @@
           Object.assign(t.default, t),
           (e.exports = t.default));
       },
-      1409: (e, t) => {
+      3714: (e, t) => {
         "use strict";
         function r(e) {
           let {
@@ -751,7 +751,7 @@
             },
           }));
       },
-      8628: (e, t) => {
+      6997: (e, t) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -784,7 +784,7 @@
             unoptimized: !1,
           };
       },
-      8655: (e, t) => {
+      9657: (e, t) => {
         "use strict";
         function r(e) {
           var t;
@@ -807,7 +807,7 @@
           (r.__next_img_default = !0));
         let n = r;
       },
-      4963: (e, t, r) => {
+      9828: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "default", {
@@ -816,7 +816,7 @@
               return a;
             },
           }));
-        let n = r(5032),
+        let n = r(5731),
           i = () => {},
           o = () => {};
         function a(e) {
@@ -861,15 +861,15 @@
           );
         }
       },
-      603: (e, t, r) => {
+      1818: (e, t, r) => {
         "use strict";
         (r.r(t), r.d(t, { default: () => u, metadata: () => l }));
-        var n = r(9222),
-          i = r(6904),
+        var n = r(7616),
+          i = r(5818),
           o = r.n(i),
-          a = r(9231),
+          a = r(84),
           s = r.n(a);
-        r(5988);
+        r(5e3);
         let l = { title: "Create Next App", description: "Generated by create next app" };
         function u({ children: e }) {
           return n.jsx("html", {
@@ -881,11 +881,11 @@
           });
         }
       },
-      7946: (e, t, r) => {
+      7073: (e, t, r) => {
         "use strict";
         (r.r(t), r.d(t, { default: () => a }));
-        var n = r(9222),
-          i = r(5384),
+        var n = r(7616),
+          i = r(8162),
           o = r.n(i);
         function a() {
           return (0, n.jsxs)("div", {
@@ -1012,7 +1012,7 @@
           });
         }
       },
-      1920: (e, t) => {
+      8799: (e, t) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -1061,14 +1061,14 @@
           Object.assign(t.default, t),
           (e.exports = t.default));
       },
-      9182: (e, t, r) => {
+      6371: (e, t, r) => {
         "use strict";
-        let { createProxy: n } = r(1924);
+        let { createProxy: n } = r(351);
         e.exports = n(
-          "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/image-component.js",
+          "/home/runner/work/diff-artifacts-example/diff-artifacts-example/node_modules/.pnpm/next@14.2.34_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/image-component.js",
         );
       },
-      4121: (e) => {
+      3089: (e) => {
         (() => {
           "use strict";
           "undefined" != typeof __nccwpck_require__ && (__nccwpck_require__.ab = __dirname + "/");
@@ -1150,7 +1150,7 @@
             (e.exports = t));
         })();
       },
-      5143: (e, t) => {
+      2474: (e, t) => {
         "use strict";
         function r(e, t) {
           void 0 === t && (t = {});
@@ -1473,7 +1473,7 @@
           (t.tokensToRegexp = s),
           (t.pathToRegexp = l));
       },
-      2843: (e, t, r) => {
+      7096: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -1486,15 +1486,15 @@
               return d;
             },
           }));
-        let n = r(8037),
+        let n = r(3013),
           i = (function (e) {
             return e && e.__esModule ? e : { default: e };
-          })(r(1956)),
-          o = r(9531),
-          a = r(355),
-          s = r(8377),
-          l = r(6074),
-          u = r(3256);
+          })(r(7855)),
+          o = r(2193),
+          a = r(5980),
+          s = r(1981),
+          l = r(2893),
+          u = r(3102);
         function c(e) {
           let t = "";
           return (
@@ -1538,7 +1538,7 @@
           return t;
         }
       },
-      8037: (e, t, r) => {
+      3013: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -1560,7 +1560,7 @@
               return l;
             },
           }));
-        let n = r(3256),
+        let n = r(3102),
           i = {
             icon: { filename: "icon", extensions: ["ico", "jpg", "jpeg", "png", "svg"] },
             apple: { filename: "apple-icon", extensions: ["jpg", "jpeg", "png"] },
@@ -1603,13 +1603,13 @@
           return ("/" !== t[0] && (t = "/" + t), !t.endsWith("/page") && s(t, o, !1));
         }
       },
-      8674: (e, t, r) => {
+      1429: (e, t, r) => {
         "use strict";
         function n(e) {
           return function () {
             let { cookie: t } = e;
             if (!t) return {};
-            let { parse: n } = r(4121);
+            let { parse: n } = r(3089);
             return n(Array.isArray(t) ? t.join("; ") : t);
           };
         }
@@ -1621,7 +1621,7 @@
             },
           }));
       },
-      4026: (e, t, r) => {
+      3821: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -1637,7 +1637,7 @@
               return o;
             },
           }));
-        let n = r(6074),
+        let n = r(2893),
           i = ["(..)(..)", "(.)", "(..)", "(...)"];
         function o(e) {
           return void 0 !== e.split("/").find((e) => i.find((t) => e.startsWith(t)));
@@ -1681,7 +1681,7 @@
           return { interceptingRoute: t, interceptedRoute: o };
         }
       },
-      9531: (e, t, r) => {
+      2193: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -1701,14 +1701,14 @@
             },
           }));
         let n = r(7360),
-          i = r(6114),
-          o = r(3277),
-          a = r(355),
-          s = r(9934),
-          l = r(1894),
-          u = r(3341),
-          c = r(6074),
-          f = r(6043);
+          i = r(8819),
+          o = r(9269),
+          a = r(5980),
+          s = r(1288),
+          l = r(5572),
+          u = r(1691),
+          c = r(2893),
+          f = r(9521);
         function d(e, t, r, i, o) {
           if (i && t && o) {
             let t = (0, n.parse)(e.url, !0);
@@ -1919,7 +1919,7 @@
           );
         }
       },
-      3803: (e, t) => {
+      5815: (e, t) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "escapeStringRegexp", {
@@ -1934,7 +1934,7 @@
           return r.test(e) ? e.replace(n, "\\$&") : e;
         }
       },
-      3813: (e, t, r) => {
+      2442: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "getImgProps", {
@@ -1943,9 +1943,9 @@
               return s;
             },
           }),
-          r(5755));
-        let n = r(3332),
-          i = r(8030);
+          r(2649));
+        let n = r(1389),
+          i = r(201);
         function o(e) {
           return void 0 !== e.default;
         }
@@ -2176,7 +2176,7 @@
           };
         }
       },
-      8377: (e, t) => {
+      1981: (e, t) => {
         "use strict";
         function r(e) {
           let t = 5381;
@@ -2198,7 +2198,7 @@
             },
           }));
       },
-      6114: (e, t) => {
+      8819: (e, t) => {
         "use strict";
         function r(e, t) {
           let r;
@@ -2221,7 +2221,7 @@
             },
           }));
       },
-      3332: (e, t) => {
+      1389: (e, t) => {
         "use strict";
         function r(e) {
           let {
@@ -2259,7 +2259,7 @@
             },
           }));
       },
-      8030: (e, t) => {
+      201: (e, t) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -2292,7 +2292,7 @@
             unoptimized: !1,
           };
       },
-      5384: (e, t, r) => {
+      8162: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -2305,10 +2305,10 @@
               return s;
             },
           }));
-        let n = r(1569),
-          i = r(3813),
-          o = r(9182),
-          a = n._(r(1246));
+        let n = r(4667),
+          i = r(2442),
+          o = r(6371),
+          a = n._(r(2727));
         function s(e) {
           let { props: t } = (0, i.getImgProps)(e, {
             defaultLoader: a.default,
@@ -2326,7 +2326,7 @@
         }
         let l = o.Image;
       },
-      1246: (e, t) => {
+      2727: (e, t) => {
         "use strict";
         function r(e) {
           var t;
@@ -2349,12 +2349,12 @@
           (r.__next_img_default = !0));
         let n = r;
       },
-      1956: (e, t, r) => {
+      7855: (e, t, r) => {
         "use strict";
         let n;
         ((n = r(5315)), (e.exports = n));
       },
-      9058: (e, t) => {
+      5462: (e, t) => {
         "use strict";
         function r(e) {
           return e.startsWith("/") ? e : "/" + e;
@@ -2367,7 +2367,7 @@
             },
           }));
       },
-      3256: (e, t) => {
+      3102: (e, t) => {
         "use strict";
         function r(e) {
           return e.replace(/\\/g, "/");
@@ -2380,7 +2380,7 @@
             },
           }));
       },
-      6074: (e, t, r) => {
+      2893: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -2393,8 +2393,8 @@
               return a;
             },
           }));
-        let n = r(9058),
-          i = r(1865);
+        let n = r(5462),
+          i = r(9880);
         function o(e) {
           return (0, n.ensureLeadingSlash)(
             e
@@ -2415,7 +2415,7 @@
           return e.replace(/\.rsc($|\?)/, "$1");
         }
       },
-      9855: (e, t, r) => {
+      918: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "parseRelativeUrl", {
@@ -2424,8 +2424,8 @@
               return i;
             },
           }),
-          r(3322));
-        let n = r(3151);
+          r(4338));
+        let n = r(8082);
         function i(e, t) {
           let r = new URL("http://n"),
             i = t ? new URL(t, r) : e.startsWith(".") ? new URL("http://n") : r,
@@ -2447,7 +2447,7 @@
           };
         }
       },
-      361: (e, t, r) => {
+      5553: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "parseUrl", {
@@ -2456,8 +2456,8 @@
               return o;
             },
           }));
-        let n = r(3151),
-          i = r(9855);
+        let n = r(8082),
+          i = r(918);
         function o(e) {
           if (e.startsWith("/")) return (0, i.parseRelativeUrl)(e);
           let t = new URL(e);
@@ -2473,7 +2473,7 @@
           };
         }
       },
-      3277: (e, t, r) => {
+      9269: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "getPathMatch", {
@@ -2482,7 +2482,7 @@
               return i;
             },
           }));
-        let n = r(5143);
+        let n = r(2474);
         function i(e, t) {
           let r = [],
             i = (0, n.pathToRegexp)(e, r, {
@@ -2506,7 +2506,7 @@
           };
         }
       },
-      1894: (e, t, r) => {
+      5572: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -2522,12 +2522,12 @@
               return d;
             },
           }));
-        let n = r(5143),
-          i = r(3803),
-          o = r(361),
-          a = r(4026),
-          s = r(1920),
-          l = r(8674);
+        let n = r(2474),
+          i = r(5815),
+          o = r(5553),
+          a = r(3821),
+          s = r(8799),
+          l = r(1429);
         function u(e) {
           return e.replace(/__ESC_COLON_/gi, ":");
         }
@@ -2659,7 +2659,7 @@
           );
         }
       },
-      3151: (e, t) => {
+      8082: (e, t) => {
         "use strict";
         function r(e) {
           let t = {};
@@ -2715,7 +2715,7 @@
             },
           }));
       },
-      3341: (e, t) => {
+      1691: (e, t) => {
         "use strict";
         function r(e) {
           return e.replace(/\/$/, "") || "/";
@@ -2728,7 +2728,7 @@
             },
           }));
       },
-      9934: (e, t, r) => {
+      1288: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "getRouteMatcher", {
@@ -2737,7 +2737,7 @@
               return i;
             },
           }));
-        let n = r(3322);
+        let n = r(4338);
         function i(e) {
           let { re: t, groups: r } = e;
           return (e) => {
@@ -2767,7 +2767,7 @@
           };
         }
       },
-      355: (e, t, r) => {
+      5980: (e, t, r) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -2786,10 +2786,10 @@
               return s;
             },
           }));
-        let n = r(6043),
-          i = r(4026),
-          o = r(3803),
-          a = r(3341);
+        let n = r(9521),
+          i = r(3821),
+          o = r(5815),
+          a = r(1691);
         function s(e) {
           let t = e.startsWith("[") && e.endsWith("]");
           t && (e = e.slice(1, -1));
@@ -2909,7 +2909,7 @@
           return { namedRegex: "^" + i + (n ? "(?:(/.*)?)" : "") + "$" };
         }
       },
-      1865: (e, t) => {
+      9880: (e, t) => {
         "use strict";
         function r(e) {
           return "(" === e[0] && e.endsWith(")");
@@ -2931,7 +2931,7 @@
         let n = "__PAGE__",
           i = "__DEFAULT__";
       },
-      3322: (e, t) => {
+      4338: (e, t) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           (function (e, t) {
@@ -3068,7 +3068,7 @@
           return JSON.stringify({ message: e.message, stack: e.stack });
         }
       },
-      5755: (e, t) => {
+      2649: (e, t) => {
         "use strict";
         (Object.defineProperty(t, "__esModule", { value: !0 }),
           Object.defineProperty(t, "warnOnce", {
@@ -3079,10 +3079,10 @@
           }));
         let r = (e) => {};
       },
-      7275: (e, t, r) => {
+      2228: (e, t, r) => {
         "use strict";
         (r.r(t), r.d(t, { default: () => i }));
-        var n = r(2843);
+        var n = r(7096);
         let i = (e) => [
           {
             type: "image/x-icon",
@@ -3091,11 +3091,11 @@
           },
         ];
       },
-      5988: () => {},
+      5e3: () => {},
     }));
   var t = require("../webpack-runtime.js");
   t.C(e);
   var r = (e) => t((t.s = e)),
-    n = t.X(0, [867, 733], () => r(9032));
+    n = t.X(0, [884, 144], () => r(5661));
   module.exports = n;
 })();

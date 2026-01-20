@@ -20,6 +20,6 @@
   var r = require("../webpack-runtime.js");
   r.C(e);
   var s = (e) => r((r.s = e)),
-    t = r.X(0, [192], () => s(9192));
+    t = r.X(0, [245], () => s(8245));
   module.exports = t;
 })();
